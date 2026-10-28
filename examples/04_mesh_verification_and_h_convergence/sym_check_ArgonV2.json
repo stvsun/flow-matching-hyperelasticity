@@ -1,0 +1,307 @@
+{
+ "sources": {
+  "ens_dir": {
+   "path": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027",
+   "pipeline": {
+    "corrector": false,
+    "corrector_anchor": null,
+    "corrector_backend": "none",
+    "corrector_coords": null,
+    "corrector_iso": null,
+    "corrector_iters": null,
+    "corrector_ls": null,
+    "corrector_stress_eq": null,
+    "corrector_stress_ps": null,
+    "corrector_stress_uni": null,
+    "corrector_triangulation": null,
+    "deconv_lambda": 0.0,
+    "mesh_coords": "log_stretch",
+    "mesh_log_coords": true,
+    "mesh_log_coords_requested_legacy": false,
+    "mesh_schema": "v2",
+    "n_steps": 50,
+    "readout_t": null,
+    "reference_patch": "mooney",
+    "reference_patch_hencky_radii": [
+     0.15,
+     0.25
+    ],
+    "s3_mode": "strict",
+    "s3_symmetrize": true,
+    "s3_symmetrize_source": "--s3_symmetrize",
+    "seed": 2026,
+    "smooth_sigma": 0.0,
+    "treloar_data": "primary"
+   },
+   "reference_patch": "mooney",
+   "rows": [
+    {
+     "surface": "sample_000",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1474034167235914e-08,
+     "p90": 1.2629782213480222e-05,
+     "max": 8.09315824881196e-05
+    },
+    {
+     "surface": "sample_001",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1641662744921177e-08,
+     "p90": 1.2893882740172581e-05,
+     "max": 0.00013368016516324133
+    },
+    {
+     "surface": "sample_002",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1753215289900254e-08,
+     "p90": 1.2952470569871419e-05,
+     "max": 4.595720747602172e-05
+    },
+    {
+     "surface": "sample_003",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1779918374088538e-08,
+     "p90": 1.3130967818142381e-05,
+     "max": 0.00010408307571196929
+    },
+    {
+     "surface": "sample_004",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.173948227517485e-08,
+     "p90": 1.2612045975402032e-05,
+     "max": 4.7098801587708294e-05
+    },
+    {
+     "surface": "sample_005",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.259645987516933e-08,
+     "p90": 1.2810599582735453e-05,
+     "max": 5.39674329047557e-05
+    },
+    {
+     "surface": "sample_006",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1571687608125103e-08,
+     "p90": 1.2017723383905896e-05,
+     "max": 5.432381294667721e-05
+    },
+    {
+     "surface": "sample_007",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1681208889058325e-08,
+     "p90": 1.38857712954632e-05,
+     "max": 7.126811397029087e-05
+    },
+    {
+     "surface": "sample_008",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1883010131441551e-08,
+     "p90": 1.2140547369199344e-05,
+     "max": 0.00010034013394033536
+    },
+    {
+     "surface": "sample_009",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1750714179470378e-08,
+     "p90": 1.2942023022333162e-05,
+     "max": 5.201507156016305e-05
+    },
+    {
+     "surface": "sample_010",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.15791625177053e-08,
+     "p90": 1.2652024815906786e-05,
+     "max": 8.166467887349427e-05
+    },
+    {
+     "surface": "sample_011",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.2647181080183145e-08,
+     "p90": 1.1847879250126429e-05,
+     "max": 9.72357447608374e-05
+    },
+    {
+     "surface": "sample_012",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1795830978655886e-08,
+     "p90": 1.2781533769157263e-05,
+     "max": 5.0082951929653063e-05
+    },
+    {
+     "surface": "sample_013",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1621223983127038e-08,
+     "p90": 1.1420071496104358e-05,
+     "max": 0.00014854037726763636
+    },
+    {
+     "surface": "sample_014",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1729660798209807e-08,
+     "p90": 1.2360076834738767e-05,
+     "max": 7.923279190436006e-05
+    },
+    {
+     "surface": "sample_015",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1519497356005104e-08,
+     "p90": 1.1966034617216813e-05,
+     "max": 0.00012941630848217756
+    },
+    {
+     "surface": "sample_016",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1660318932626978e-08,
+     "p90": 1.2535478526842791e-05,
+     "max": 0.00011597565026022494
+    },
+    {
+     "surface": "sample_017",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1570858049481103e-08,
+     "p90": 1.2718686775770052e-05,
+     "max": 0.00010344767360948026
+    },
+    {
+     "surface": "sample_018",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.2783750058531496e-08,
+     "p90": 1.2659321510000166e-05,
+     "max": 0.00010016919986810535
+    },
+    {
+     "surface": "sample_019",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.258866966225014e-08,
+     "p90": 1.1791387260018408e-05,
+     "max": 5.5604152294108644e-05
+    },
+    {
+     "surface": "sample_mean",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.1656514864455403e-08,
+     "p90": 1.2618707478395683e-05,
+     "max": 5.956691165920347e-05
+    }
+   ],
+   "members_summary": {
+    "n_surfaces": 20,
+    "median_of_median": 1.1734571536692329e-08,
+    "median_of_p90": 1.2640903514693503e-05,
+    "max_of_max": 0.00014854037726763636,
+    "min_of_max": 4.595720747602172e-05
+   }
+  },
+  "db": {
+   "path": "/raid/ws2414/experiments/20260927_graded/data/G3/db/hyperelastic_db.npz",
+   "rows": [
+    {
+     "surface": "database row 0",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.3336777904271457e-08,
+     "p90": 9.101837895286753e-06,
+     "max": 5.859154407517053e-05
+    },
+    {
+     "surface": "database row 1",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.3336777904271457e-08,
+     "p90": 9.101837895286753e-06,
+     "max": 5.859154407517053e-05
+    },
+    {
+     "surface": "database row 2",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.3336777904271457e-08,
+     "p90": 9.101837895286753e-06,
+     "max": 5.859154407517053e-05
+    }
+   ]
+  }
+ },
+ "floors": {
+  "export": {
+   "grid": {
+    "n1": 64,
+    "n3": 64,
+    "x1": [
+     0.5,
+     5.25
+    ],
+    "x3": [
+     0.09,
+     2.0
+    ],
+    "n_admissible": 3631
+   },
+   "rows": [
+    {
+     "surface": "exact neo-Hookean (interpolation floor)",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 1.3336778792449877e-08,
+     "p90": 9.101838804781455e-06,
+     "max": 5.859154771314934e-05
+    },
+    {
+     "surface": "exact Mooney-Rivlin",
+     "n_pixels": 629,
+     "frac_pixels_full_orbit": 0.1732305150096392,
+     "mean_orbit_size": 3.540071605618287,
+     "median": 8.176552768190959e-09,
+     "p90": 4.765043559018531e-06,
+     "max": 3.3722619264153764e-05
+    }
+   ]
+  }
+ },
+ "require_all_six": true
+}

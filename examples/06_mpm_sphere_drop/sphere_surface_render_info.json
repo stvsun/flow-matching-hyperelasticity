@@ -1,0 +1,44 @@
+{
+ "frames": [
+  "rubber-sphere-00000.vtk",
+  "rubber-sphere-00001.vtk",
+  "rubber-sphere-00002.vtk",
+  "rubber-sphere-00003.vtk",
+  "rubber-sphere-00004.vtk",
+  "rubber-sphere-00005.vtk",
+  "rubber-sphere-00006.vtk",
+  "rubber-sphere-00007.vtk",
+  "rubber-sphere-00008.vtk",
+  "rubber-sphere-00009.vtk",
+  "rubber-sphere-00010.vtk",
+  "rubber-sphere-00011.vtk"
+ ],
+ "color_by": "sigma_yy",
+ "vmin": -1835923.4596067558,
+ "vmax": 483566.31957431557,
+ "montage_px": [
+  2080,
+  1620
+ ],
+ "figure_in": [
+  4.297,
+  3.7474798076923075
+ ],
+ "dpi": 484.05864556667444,
+ "frame_interval_us": 24.999999999999996,
+ "frame_interval_source": "Argon_examples/06_mpm_sphere_drop/level_4_vtk/meta.json: dt x frame_interval_steps",
+ "times_us": [
+  0.0,
+  24.999999999999996,
+  49.99999999999999,
+  74.99999999999999,
+  99.99999999999999,
+  124.99999999999999,
+  149.99999999999997,
+  174.99999999999997,
+  199.99999999999997,
+  224.99999999999997,
+  249.99999999999997,
+  274.99999999999994
+ ]
+}

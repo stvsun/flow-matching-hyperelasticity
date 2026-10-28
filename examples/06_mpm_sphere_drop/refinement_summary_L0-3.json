@@ -1,0 +1,1358 @@
+{
+ "level_0": {
+  "level": 0,
+  "subdivision": 1,
+  "n_particles": 925,
+  "n_parent": 925,
+  "n_refined": 0,
+  "n_zone_parents": 406,
+  "n_zone": 406,
+  "n_child": 0,
+  "dt": 1e-07,
+  "num_steps": 6500,
+  "num_steps_run": 6500,
+  "t_end_s": 0.00065,
+  "t_end_run_s": 0.00065,
+  "truncated": false,
+  "frame_index_naming": true,
+  "frame_interval_steps": 250,
+  "n_frames": 26,
+  "max_vtk_frame": 26,
+  "vtk_written": false,
+  "n_vtk_frames": 0,
+  "log_every_steps": 65,
+  "n_log_samples": 100,
+  "wall_time_s": 54.08008146286011,
+  "setup_time_s": 0.6412496566772461,
+  "vtk_time_s": 0.0,
+  "diag_time_s": 0.2388930320739746,
+  "step_time_ms": 8.283259758582481,
+  "total_mass_kg": 0.00011215624999999995,
+  "peak_F_momentum_N": 23.41947357653582,
+  "t_peak_F_momentum_s": 0.00010375,
+  "force_window_s": 2.4999999999999998e-06,
+  "onset_s": 4.9999999999999996e-06,
+  "onset_impulse_Ns": 0.00010348800080769082,
+  "onset_impulse_over_Mv0": 0.046135637027669374,
+  "peak_F_momentum_incl_onset_N": 37.56237117794395,
+  "peak_F_momentum_step_N": 23.43822527131005,
+  "impulse_y_Ns": 0.0038002259791431,
+  "peak_F_wall_N": 23.267417534623224,
+  "peak_F_wall_definition": "legacy: total mass x |d<v_y>/dt| of the unweighted mean particle velocity at the log cadence",
+  "contact": {
+   "threshold_frac": 0.01,
+   "peak_N": 23.41947357653582,
+   "t_peak_s": 0.00010375,
+   "t_start_s": 1.2499999999999999e-06,
+   "t_end_s": 0.00029874999999999997,
+   "duration_s": 0.00029749999999999997,
+   "complete": true,
+   "v_rebound_mps": 13.883318844407697,
+   "v_rebound_time_s": 0.00065,
+   "restitution": 0.6941659422203849,
+   "t_geometric_touch_s": 1.2500000000000185e-05
+  },
+  "v_cm_end_mps": 13.883318844407697,
+  "restitution_cm_end": 0.6941659422203849,
+  "KE_ratio_end": 0.6748363972731113,
+  "gap0_m": 0.0002500000000000037,
+  "delta_max_cm_m": 0.001388252515826171,
+  "t_delta_max_s": 0.0001596,
+  "y_min_particles_m": 7.971834209944369e-05,
+  "peak_sig_max_Pa": 7306746.721803721,
+  "peak_sig_diff_Pa": 8692037.736389449,
+  "peak_sig_diff_definition": "spatial range: max_p sigma_1 - min_p sigma_3 (as before 2026-09-27)",
+  "peak_sig_diff_particle_Pa": 1794537.394022245,
+  "peak_sig_yy_compressive_Pa": 7306746.721803723,
+  "r_perp_at_peak_sig_yy_m": 2.48374603233007e-17,
+  "peak_sig_yy_axis_Pa": 1767684.629226081,
+  "t_peak_sig_yy_axis_s": 0.00027949999999999996,
+  "axis_radius_m": 0.0005,
+  "n_axis_particles": 57,
+  "contact_phase_end_s": 0.00029874999999999997,
+  "peak_sig_max_contact_Pa": 3236277.348354439,
+  "peak_sig_diff_particle_contact_Pa": 1438368.1065824772,
+  "peak_sig_diff_contact_Pa": 4144885.8122785557,
+  "peak_sig_yy_compressive_contact_Pa": 2622272.487075261,
+  "t_peak_sig_yy_compressive_contact_s": 0.00026,
+  "r_perp_at_peak_sig_yy_contact_m": 2.48374603233007e-17,
+  "peak_sig_yy_axis_contact_Pa": 1767684.629226081,
+  "t_peak_sig_yy_axis_contact_s": 0.00027949999999999996,
+  "symmetry": {
+   "d4_unmatched": 0,
+   "sig_yy_max_rel": 3.6486157852563746e-13,
+   "sig_yy_lower_max_rel": 5.34115439319515e-13,
+   "disp_max_rel": 2.0743234730446776e-13,
+   "at_peak_force": {
+    "t_s": 0.000104,
+    "sig_yy_max_rel": 5.649453234948833e-14,
+    "sig_yy_lower_max_rel": 5.649453234948833e-14,
+    "disp_max_rel": 2.5972478506536442e-14
+   },
+   "P_x_max_abs_over_Mv0": 9.062709717070256e-17,
+   "P_z_max_abs_over_Mv0": 8.21308068109492e-17
+  },
+  "timing": {
+   "constitutive_s": 24.40908183157444,
+   "constitutive_calls": 6500,
+   "material_eval_s": 22.4981836527586,
+   "material_eval_calls": 6500,
+   "material_eval_points": 6012500,
+   "query_s": 2.9762718342244625,
+   "query_calls": 6500,
+   "query_points": 6012500,
+   "query_aux_s": 3.125568676739931,
+   "query_aux_calls": 13123,
+   "query_aux_points": 1495108,
+   "roundtrip_s": 1.9108981788158417,
+   "roundtrip_ms_per_step": 0.29398433520243716,
+   "constitutive_ms_per_step": 3.75524335870376,
+   "material_eval_us_per_particle_step": 3.741901647028457,
+   "query_us_per_particle_step": 0.4950140264822391,
+   "cache_stats": {
+    "hits": 5948412,
+    "misses": 64088,
+    "total": 6012500,
+    "hit_rate": 0.9893408731808732
+   },
+   "locate_benchmark": {
+    "n_calls": 129,
+    "n_points": 119325,
+    "t_cached_s": 0.031705815345048904,
+    "t_uncached_s": 0.04687768965959549,
+    "n_hits": 117999,
+    "n_agree": 119325,
+    "cached_us_per_point": 0.26570974519211316,
+    "uncached_us_per_point": 0.39285723578123183,
+    "speedup": 1.478520238304352,
+    "hit_rate": 0.9888874921433061,
+    "agree_fraction": 1.0,
+    "bench_every": 50
+   },
+   "n_steps": 6500,
+   "n_particles": 925
+  },
+  "cache_stats": {
+   "hits": 5948412,
+   "misses": 64088,
+   "total": 6012500,
+   "hit_rate": 0.9893408731808732
+  },
+  "hull_stats": {
+   "n_queries": 6012500,
+   "n_outside": 0,
+   "outside_fraction": 0.0,
+   "max_outside_dist": 0.0,
+   "out_of_hull": "extrapolate",
+   "max_outside_dist_to": "hull",
+   "triangulation": "grid_bs"
+  },
+  "grid": {
+   "mode": "free",
+   "h": 0.001,
+   "particle_shift_xz_m": 0.006749999999999999,
+   "n_nodes": [
+    19,
+    14,
+    19
+   ],
+   "spacing_m": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "x_range_m": [
+    0.0009999999999999992,
+    0.019000000000000003
+   ],
+   "y_range_m": [
+    -0.003,
+    0.010000000000000002
+   ],
+   "z_range_m": [
+    0.0009999999999999992,
+    0.019000000000000003
+   ],
+   "n_x_clamp_nodes": 0,
+   "n_z_clamp_nodes": 0,
+   "n_wall_nodes": 4,
+   "x_clamp_gap_over_h": null,
+   "z_clamp_gap_over_h": null
+  },
+  "sphere_mask": {
+   "mode": "symmetric",
+   "n_particles": 925,
+   "mean_offset_from_centre_m": [
+    3.7730235602495554e-17,
+    -2.6020852139652106e-18,
+    -6.5052130349130266e-18
+   ]
+  },
+  "mesh_path": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+  "best_mesh_path": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+  "device": "cuda",
+  "device_requested": "cuda",
+  "solver": {
+   "requested_device": "cuda",
+   "device": "cuda",
+   "cpu_fallback": false,
+   "class": "MPMSolver3DHyperelasticGPU",
+   "torch_device": "cuda",
+   "dtype": "torch.float64"
+  },
+  "kinematics": {
+   "velocity_gradient": "L",
+   "grid_node_spacing": "exact",
+   "gimp_gradient": "piecewise"
+  },
+  "material": {
+   "mu0_Pa": 404387.19942587515,
+   "K_Pa": 10000000.0,
+   "K_over_mu0": 24.728774833123808,
+   "coords": "log_stretch",
+   "blend": "triple",
+   "out_of_hull": "extrapolate",
+   "isochoric": true,
+   "degenerate_tol": 0.01,
+   "mu0_file_value": 404387.19942587515,
+   "mu0_units": "Pa",
+   "mu0_units_source": "file",
+   "coords_file": "log_stretch",
+   "mesh_schema_version": 2,
+   "small_strain": {
+    "amplitudes": [
+     0.001,
+     0.01,
+     0.05
+    ],
+    "shear_secant_over_mu0": [
+     1.0032724965751816,
+     1.003255942910719,
+     1.0028548424140271
+    ],
+    "uniaxial_secant_over_3mu0": [
+     1.0032672840561747,
+     1.0032489638316082,
+     1.0013393501915782
+    ],
+    "min_over_mu0": 1.0013393501915782,
+    "band": [
+     0.5,
+     2.0
+    ],
+    "status": "ok",
+    "status_basis": "one_sided",
+    "status_symmetric": "ok",
+    "one_sided": {
+     "shear_pos": [
+      1.0032724965751816,
+      1.003255942910719,
+      1.0028548424140271
+     ],
+     "shear_neg": [
+      1.0032724965751816,
+      1.003255942910719,
+      1.0028548424140271
+     ],
+     "uniaxial_tension": [
+      1.014193619019615,
+      1.0096277150608748,
+      0.9893633284617205
+     ],
+     "uniaxial_compression": [
+      0.9923402802548478,
+      0.9968033291539814,
+      1.0116427570033972
+     ]
+    },
+    "max_one_sided_dev": 0.014193619019615022,
+    "prestress_over_mu0": 0.0,
+    "rest_offset_over_mu0": 1.3219694011907819e-17,
+    "accuracy": "accurate",
+    "accuracy_tol": 0.25,
+    "mode": "warn"
+   },
+   "triangulation": "grid_bs",
+   "triangulation_info": {
+    "rule": "grid_bs",
+    "shear": 7.582408579786836e-05,
+    "shear_relative": 0.0001,
+    "tie_tol": 1e-08,
+    "n_points": 3631,
+    "n_simplices": 7059,
+    "n_ties": 3504,
+    "n_flipped": 1748,
+    "n_ties_unresolved": 0,
+    "sliver_ratio": 0.017693397585252298,
+    "n_degenerate": 0,
+    "n_pruned": 0
+   },
+   "faces_match_triangulation": true
+  },
+  "hertz_reference": {
+   "mu0_Pa": 404387.19942587515,
+   "K_Pa": 10000000.0,
+   "E_Pa": 1197026.1959108324,
+   "nu": 0.48004956340148613,
+   "mass_kg": 0.00010970441546335556,
+   "compressible": {
+    "E_star_Pa": 1555483.642138482,
+    "delta_max_m": 0.0029753065607749127,
+    "delta_over_R": 0.9917688535916376,
+    "F_max_N": 18.435817154045324,
+    "T_contact_s": 0.0004378163604180284
+   },
+   "incompressible": {
+    "E_star_Pa": 1617548.7977035006,
+    "delta_max_m": 0.002929105017460722,
+    "delta_over_R": 0.976368339153574,
+    "F_max_N": 18.7266101436096,
+    "T_contact_s": 0.0004310178033193453
+   },
+   "note": "Hertz is formally invalid for delta/R > ~0.1 (Tatara 1989 stiffening 1.5-2x at delta/R ~ 0.5); order-of-magnitude reference only."
+  },
+  "settings": {
+   "radius": 0.003,
+   "grid_spacing": 0.001,
+   "density": 970.0,
+   "v0": 20.0,
+   "K_Pa": 10000000.0,
+   "material_options": {
+    "flow-mesh-mu0-units": null,
+    "hyper-mesh-coords": "log_stretch",
+    "hyper-blend": "triple",
+    "hyper-out-of-hull": "extrapolate",
+    "hyper-allow-unphysical-K-ratio": false,
+    "hyper-small-strain-check": "warn",
+    "hyper-small-strain-status": "one_sided",
+    "hyper-small-strain-accuracy-tol": 0.25,
+    "hyper-mesh-triangulation": "grid_bs"
+   },
+   "mesh_sha256": "fc60a4f05546b070a758d85b23868ea2fc2d96c7b9b865a44ffa39ac3730db07",
+   "force_window_us": 2.5,
+   "onset_us": 5.0,
+   "contact_frac": 0.01,
+   "axis_radius": null,
+   "n_log": 100,
+   "n_frames": 26,
+   "energy": false
+  }
+ },
+ "level_1": {
+  "level": 1,
+  "subdivision": 2,
+  "n_particles": 3767,
+  "n_parent": 925,
+  "n_refined": 406,
+  "n_zone_parents": 406,
+  "n_zone": 3248,
+  "n_child": 3248,
+  "dt": 1e-07,
+  "num_steps": 6500,
+  "num_steps_run": 6500,
+  "t_end_s": 0.00065,
+  "t_end_run_s": 0.00065,
+  "truncated": false,
+  "frame_index_naming": true,
+  "frame_interval_steps": 250,
+  "n_frames": 26,
+  "max_vtk_frame": 26,
+  "vtk_written": false,
+  "n_vtk_frames": 0,
+  "log_every_steps": 65,
+  "n_log_samples": 100,
+  "wall_time_s": 104.96987104415894,
+  "setup_time_s": 0.14650416374206543,
+  "vtk_time_s": 0.0,
+  "diag_time_s": 0.6590862274169922,
+  "step_time_ms": 16.04781304872953,
+  "total_mass_kg": 0.00011215624999999996,
+  "peak_F_momentum_N": 23.984220158044366,
+  "t_peak_F_momentum_s": 0.00010375,
+  "force_window_s": 2.4999999999999998e-06,
+  "onset_s": 4.9999999999999996e-06,
+  "onset_impulse_Ns": 0.00010505108751776527,
+  "onset_impulse_over_Mv0": 0.04683247144843256,
+  "peak_F_momentum_incl_onset_N": 36.695278559294685,
+  "peak_F_momentum_step_N": 23.997791706757724,
+  "impulse_y_Ns": 0.0037970919053487697,
+  "peak_F_wall_N": 27.1558553510213,
+  "peak_F_wall_definition": "legacy: total mass x |d<v_y>/dt| of the unweighted mean particle velocity at the log cadence",
+  "contact": {
+   "threshold_frac": 0.01,
+   "peak_N": 23.984220158044366,
+   "t_peak_s": 0.00010375,
+   "t_start_s": 1.2499999999999999e-06,
+   "t_end_s": 0.00035874999999999997,
+   "duration_s": 0.00035749999999999996,
+   "complete": true,
+   "v_rebound_mps": 13.85537502679315,
+   "v_rebound_time_s": 0.00065,
+   "restitution": 0.6927687513396574,
+   "t_geometric_touch_s": 1.2500000000000185e-05
+  },
+  "v_cm_end_mps": 13.85537502679315,
+  "restitution_cm_end": 0.6927687513396574,
+  "KE_ratio_end": 0.6941436050421004,
+  "gap0_m": 0.0002500000000000037,
+  "delta_max_cm_m": 0.0013915187403076667,
+  "t_delta_max_s": 0.00015749999999999998,
+  "y_min_particles_m": 4.0190316910447415e-05,
+  "peak_sig_max_Pa": 5475063.754688393,
+  "peak_sig_diff_Pa": 7038528.349050649,
+  "peak_sig_diff_definition": "spatial range: max_p sigma_1 - min_p sigma_3 (as before 2026-09-27)",
+  "peak_sig_diff_particle_Pa": 1543929.171836976,
+  "peak_sig_yy_compressive_Pa": 5475063.754688394,
+  "r_perp_at_peak_sig_yy_m": 2.797157557069881e-17,
+  "peak_sig_yy_axis_Pa": 1822003.3023504291,
+  "t_peak_sig_yy_axis_s": 1.95e-05,
+  "axis_radius_m": 0.0005,
+  "n_axis_particles": 159,
+  "contact_phase_end_s": 0.00035874999999999997,
+  "peak_sig_max_contact_Pa": 3241135.7752951845,
+  "peak_sig_diff_particle_contact_Pa": 1543929.171836976,
+  "peak_sig_diff_contact_Pa": 4239575.444837969,
+  "peak_sig_yy_compressive_contact_Pa": 2865249.0102253933,
+  "t_peak_sig_yy_compressive_contact_s": 4.5499999999999995e-05,
+  "r_perp_at_peak_sig_yy_contact_m": 0.00290216265231805,
+  "peak_sig_yy_axis_contact_Pa": 1822003.3023504291,
+  "t_peak_sig_yy_axis_contact_s": 1.95e-05,
+  "symmetry": {
+   "d4_unmatched": 0,
+   "sig_yy_max_rel": 5.872604946880622e-13,
+   "sig_yy_lower_max_rel": 8.534759620898674e-13,
+   "disp_max_rel": 3.4379343359682187e-13,
+   "at_peak_force": {
+    "t_s": 0.000104,
+    "sig_yy_max_rel": 1.0937528046873128e-13,
+    "sig_yy_lower_max_rel": 1.0937528046873128e-13,
+    "disp_max_rel": 2.901643781191197e-14
+   },
+   "P_x_max_abs_over_Mv0": 8.477409714509467e-17,
+   "P_z_max_abs_over_Mv0": 8.383006488289985e-17
+  },
+  "timing": {
+   "constitutive_s": 73.72441843152046,
+   "constitutive_calls": 6500,
+   "material_eval_s": 71.43351142853498,
+   "material_eval_calls": 6500,
+   "material_eval_points": 24485500,
+   "query_s": 6.861774433404207,
+   "query_calls": 6500,
+   "query_points": 24485500,
+   "query_aux_s": 3.8706316463649273,
+   "query_aux_calls": 12866,
+   "query_aux_points": 3704952,
+   "roundtrip_s": 2.2909070029854774,
+   "roundtrip_ms_per_step": 0.352447231228535,
+   "constitutive_ms_per_step": 11.342218220233917,
+   "material_eval_us_per_particle_step": 2.9173801404314794,
+   "query_us_per_particle_step": 0.2802382811624924,
+   "cache_stats": {
+    "hits": 24167398,
+    "misses": 318102,
+    "total": 24485500,
+    "hit_rate": 0.9870085560842131
+   },
+   "locate_benchmark": {
+    "n_calls": 129,
+    "n_points": 485943,
+    "t_cached_s": 0.06801386550068855,
+    "t_uncached_s": 0.14380787685513496,
+    "n_hits": 480325,
+    "n_agree": 485943,
+    "cached_us_per_point": 0.1399626406814967,
+    "uncached_us_per_point": 0.29593568969022077,
+    "speedup": 2.114390584868009,
+    "hit_rate": 0.9884389732952219,
+    "agree_fraction": 1.0,
+    "bench_every": 50
+   },
+   "n_steps": 6500,
+   "n_particles": 3767
+  },
+  "cache_stats": {
+   "hits": 24167398,
+   "misses": 318102,
+   "total": 24485500,
+   "hit_rate": 0.9870085560842131
+  },
+  "hull_stats": {
+   "n_queries": 24485500,
+   "n_outside": 0,
+   "outside_fraction": 0.0,
+   "max_outside_dist": 0.0,
+   "out_of_hull": "extrapolate",
+   "max_outside_dist_to": "hull",
+   "triangulation": "grid_bs"
+  },
+  "grid": {
+   "mode": "free",
+   "h": 0.001,
+   "particle_shift_xz_m": 0.006749999999999999,
+   "n_nodes": [
+    19,
+    14,
+    19
+   ],
+   "spacing_m": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "x_range_m": [
+    0.0009999999999999992,
+    0.019000000000000003
+   ],
+   "y_range_m": [
+    -0.003,
+    0.010000000000000002
+   ],
+   "z_range_m": [
+    0.0009999999999999992,
+    0.019000000000000003
+   ],
+   "n_x_clamp_nodes": 0,
+   "n_z_clamp_nodes": 0,
+   "n_wall_nodes": 4,
+   "x_clamp_gap_over_h": null,
+   "z_clamp_gap_over_h": null
+  },
+  "sphere_mask": {
+   "mode": "symmetric",
+   "n_particles": 925,
+   "mean_offset_from_centre_m": [
+    3.7730235602495554e-17,
+    -2.6020852139652106e-18,
+    -6.5052130349130266e-18
+   ]
+  },
+  "mesh_path": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+  "best_mesh_path": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+  "device": "cuda",
+  "device_requested": "cuda",
+  "solver": {
+   "requested_device": "cuda",
+   "device": "cuda",
+   "cpu_fallback": false,
+   "class": "MPMSolver3DHyperelasticGPU",
+   "torch_device": "cuda",
+   "dtype": "torch.float64"
+  },
+  "kinematics": {
+   "velocity_gradient": "L",
+   "grid_node_spacing": "exact",
+   "gimp_gradient": "piecewise"
+  },
+  "material": {
+   "mu0_Pa": 404387.19942587515,
+   "K_Pa": 10000000.0,
+   "K_over_mu0": 24.728774833123808,
+   "coords": "log_stretch",
+   "blend": "triple",
+   "out_of_hull": "extrapolate",
+   "isochoric": true,
+   "degenerate_tol": 0.01,
+   "mu0_file_value": 404387.19942587515,
+   "mu0_units": "Pa",
+   "mu0_units_source": "file",
+   "coords_file": "log_stretch",
+   "mesh_schema_version": 2,
+   "small_strain": {
+    "amplitudes": [
+     0.001,
+     0.01,
+     0.05
+    ],
+    "shear_secant_over_mu0": [
+     1.0032724965751816,
+     1.003255942910719,
+     1.0028548424140271
+    ],
+    "uniaxial_secant_over_3mu0": [
+     1.0032672840561747,
+     1.0032489638316082,
+     1.0013393501915782
+    ],
+    "min_over_mu0": 1.0013393501915782,
+    "band": [
+     0.5,
+     2.0
+    ],
+    "status": "ok",
+    "status_basis": "one_sided",
+    "status_symmetric": "ok",
+    "one_sided": {
+     "shear_pos": [
+      1.0032724965751816,
+      1.003255942910719,
+      1.0028548424140271
+     ],
+     "shear_neg": [
+      1.0032724965751816,
+      1.003255942910719,
+      1.0028548424140271
+     ],
+     "uniaxial_tension": [
+      1.014193619019615,
+      1.0096277150608748,
+      0.9893633284617205
+     ],
+     "uniaxial_compression": [
+      0.9923402802548478,
+      0.9968033291539814,
+      1.0116427570033972
+     ]
+    },
+    "max_one_sided_dev": 0.014193619019615022,
+    "prestress_over_mu0": 0.0,
+    "rest_offset_over_mu0": 1.3219694011907819e-17,
+    "accuracy": "accurate",
+    "accuracy_tol": 0.25,
+    "mode": "warn"
+   },
+   "triangulation": "grid_bs",
+   "triangulation_info": {
+    "rule": "grid_bs",
+    "shear": 7.582408579786836e-05,
+    "shear_relative": 0.0001,
+    "tie_tol": 1e-08,
+    "n_points": 3631,
+    "n_simplices": 7059,
+    "n_ties": 3504,
+    "n_flipped": 1748,
+    "n_ties_unresolved": 0,
+    "sliver_ratio": 0.017693397585252298,
+    "n_degenerate": 0,
+    "n_pruned": 0
+   },
+   "faces_match_triangulation": true
+  },
+  "hertz_reference": {
+   "mu0_Pa": 404387.19942587515,
+   "K_Pa": 10000000.0,
+   "E_Pa": 1197026.1959108324,
+   "nu": 0.48004956340148613,
+   "mass_kg": 0.00010970441546335556,
+   "compressible": {
+    "E_star_Pa": 1555483.642138482,
+    "delta_max_m": 0.0029753065607749127,
+    "delta_over_R": 0.9917688535916376,
+    "F_max_N": 18.435817154045324,
+    "T_contact_s": 0.0004378163604180284
+   },
+   "incompressible": {
+    "E_star_Pa": 1617548.7977035006,
+    "delta_max_m": 0.002929105017460722,
+    "delta_over_R": 0.976368339153574,
+    "F_max_N": 18.7266101436096,
+    "T_contact_s": 0.0004310178033193453
+   },
+   "note": "Hertz is formally invalid for delta/R > ~0.1 (Tatara 1989 stiffening 1.5-2x at delta/R ~ 0.5); order-of-magnitude reference only."
+  },
+  "settings": {
+   "radius": 0.003,
+   "grid_spacing": 0.001,
+   "density": 970.0,
+   "v0": 20.0,
+   "K_Pa": 10000000.0,
+   "material_options": {
+    "flow-mesh-mu0-units": null,
+    "hyper-mesh-coords": "log_stretch",
+    "hyper-blend": "triple",
+    "hyper-out-of-hull": "extrapolate",
+    "hyper-allow-unphysical-K-ratio": false,
+    "hyper-small-strain-check": "warn",
+    "hyper-small-strain-status": "one_sided",
+    "hyper-small-strain-accuracy-tol": 0.25,
+    "hyper-mesh-triangulation": "grid_bs"
+   },
+   "mesh_sha256": "fc60a4f05546b070a758d85b23868ea2fc2d96c7b9b865a44ffa39ac3730db07",
+   "force_window_us": 2.5,
+   "onset_us": 5.0,
+   "contact_frac": 0.01,
+   "axis_radius": null,
+   "n_log": 100,
+   "n_frames": 26,
+   "energy": false
+  }
+ },
+ "level_2": {
+  "level": 2,
+  "subdivision": 3,
+  "n_particles": 11481,
+  "n_parent": 925,
+  "n_refined": 406,
+  "n_zone_parents": 406,
+  "n_zone": 10962,
+  "n_child": 10962,
+  "dt": 1e-07,
+  "num_steps": 6500,
+  "num_steps_run": 6500,
+  "t_end_s": 0.00065,
+  "t_end_run_s": 0.00065,
+  "truncated": false,
+  "frame_index_naming": true,
+  "frame_interval_steps": 250,
+  "n_frames": 26,
+  "max_vtk_frame": 26,
+  "vtk_written": false,
+  "n_vtk_frames": 0,
+  "log_every_steps": 65,
+  "n_log_samples": 100,
+  "wall_time_s": 252.00276732444763,
+  "setup_time_s": 0.19701695442199707,
+  "vtk_time_s": 0.0,
+  "diag_time_s": 1.8387675285339355,
+  "step_time_ms": 38.48676919937134,
+  "total_mass_kg": 0.00011215624999999999,
+  "peak_F_momentum_N": 24.014976471483536,
+  "t_peak_F_momentum_s": 0.00010375,
+  "force_window_s": 2.4999999999999998e-06,
+  "onset_s": 4.9999999999999996e-06,
+  "onset_impulse_Ns": 0.00010417525648664418,
+  "onset_impulse_over_Mv0": 0.04644202016679596,
+  "peak_F_momentum_incl_onset_N": 36.46647062318688,
+  "peak_F_momentum_step_N": 24.039243777783625,
+  "impulse_y_Ns": 0.0037939152684425487,
+  "peak_F_wall_N": 28.3923936183765,
+  "peak_F_wall_definition": "legacy: total mass x |d<v_y>/dt| of the unweighted mean particle velocity at the log cadence",
+  "contact": {
+   "threshold_frac": 0.01,
+   "peak_N": 24.014976471483536,
+   "t_peak_s": 0.00010375,
+   "t_start_s": 1.2499999999999999e-06,
+   "t_end_s": 0.00035874999999999997,
+   "duration_s": 0.00035749999999999996,
+   "complete": true,
+   "v_rebound_mps": 13.827051710827961,
+   "v_rebound_time_s": 0.00065,
+   "restitution": 0.691352585541398,
+   "t_geometric_touch_s": 1.2500000000000185e-05
+  },
+  "v_cm_end_mps": 13.827051710827961,
+  "restitution_cm_end": 0.691352585541398,
+  "KE_ratio_end": 0.6968968007065176,
+  "gap0_m": 0.0002500000000000037,
+  "delta_max_cm_m": 0.0013920633304388085,
+  "t_delta_max_s": 0.0001578,
+  "y_min_particles_m": 2.6204907251893375e-05,
+  "peak_sig_max_Pa": 5720571.4405673,
+  "peak_sig_diff_Pa": 8241656.1728190575,
+  "peak_sig_diff_definition": "spatial range: max_p sigma_1 - min_p sigma_3 (as before 2026-09-27)",
+  "peak_sig_diff_particle_Pa": 1660516.632711416,
+  "peak_sig_yy_compressive_Pa": 5460696.056473969,
+  "r_perp_at_peak_sig_yy_m": 2.6536166564079733e-17,
+  "peak_sig_yy_axis_Pa": 1826024.9219309557,
+  "t_peak_sig_yy_axis_s": 2.6e-05,
+  "axis_radius_m": 0.0005,
+  "n_axis_particles": 493,
+  "contact_phase_end_s": 0.00035874999999999997,
+  "peak_sig_max_contact_Pa": 3170329.71430141,
+  "peak_sig_diff_particle_contact_Pa": 1660516.632711416,
+  "peak_sig_diff_contact_Pa": 4480124.553467913,
+  "peak_sig_yy_compressive_contact_Pa": 3113531.838245963,
+  "t_peak_sig_yy_compressive_contact_s": 4.5499999999999995e-05,
+  "r_perp_at_peak_sig_yy_contact_m": 0.0029749480088276654,
+  "peak_sig_yy_axis_contact_Pa": 1826024.9219309557,
+  "t_peak_sig_yy_axis_contact_s": 2.6e-05,
+  "symmetry": {
+   "d4_unmatched": 0,
+   "sig_yy_max_rel": 6.203313660506323e-13,
+   "sig_yy_lower_max_rel": 7.719807991817799e-13,
+   "disp_max_rel": 3.6506926738712483e-13,
+   "at_peak_force": {
+    "t_s": 0.000104,
+    "sig_yy_max_rel": 1.068498232984897e-13,
+    "sig_yy_lower_max_rel": 1.068498232984897e-13,
+    "disp_max_rel": 3.414499542003814e-14
+   },
+   "P_x_max_abs_over_Mv0": 1.3763990382800446e-16,
+   "P_z_max_abs_over_Mv0": 1.2291300053776528e-16
+  },
+  "timing": {
+   "constitutive_s": 210.1986353211105,
+   "constitutive_calls": 6500,
+   "material_eval_s": 204.64843031018972,
+   "material_eval_calls": 6500,
+   "material_eval_points": 74626500,
+   "query_s": 17.881908122450113,
+   "query_calls": 6500,
+   "query_points": 74626500,
+   "query_aux_s": 6.334497902542353,
+   "query_aux_calls": 13651,
+   "query_aux_points": 10317006,
+   "roundtrip_s": 5.550205010920763,
+   "roundtrip_ms_per_step": 0.8538776939878097,
+   "constitutive_ms_per_step": 32.338251587863155,
+   "material_eval_us_per_particle_step": 2.742302403438319,
+   "query_us_per_particle_step": 0.23961874297267208,
+   "cache_stats": {
+    "hits": 73620225,
+    "misses": 1006275,
+    "total": 74626500,
+    "hit_rate": 0.9865158489276598
+   },
+   "locate_benchmark": {
+    "n_calls": 129,
+    "n_points": 1481049,
+    "t_cached_s": 0.16756023466587067,
+    "t_uncached_s": 0.3898099362850189,
+    "n_hits": 1461867,
+    "n_agree": 1481049,
+    "cached_us_per_point": 0.11313618568046747,
+    "uncached_us_per_point": 0.26319854122653535,
+    "speedup": 2.326386908339756,
+    "hit_rate": 0.9870483690951481,
+    "agree_fraction": 1.0,
+    "bench_every": 50
+   },
+   "n_steps": 6500,
+   "n_particles": 11481
+  },
+  "cache_stats": {
+   "hits": 73620225,
+   "misses": 1006275,
+   "total": 74626500,
+   "hit_rate": 0.9865158489276598
+  },
+  "hull_stats": {
+   "n_queries": 74626500,
+   "n_outside": 0,
+   "outside_fraction": 0.0,
+   "max_outside_dist": 0.0,
+   "out_of_hull": "extrapolate",
+   "max_outside_dist_to": "hull",
+   "triangulation": "grid_bs"
+  },
+  "grid": {
+   "mode": "free",
+   "h": 0.001,
+   "particle_shift_xz_m": 0.006750000000000001,
+   "n_nodes": [
+    19,
+    14,
+    19
+   ],
+   "spacing_m": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "x_range_m": [
+    0.0009999999999999992,
+    0.019000000000000003
+   ],
+   "y_range_m": [
+    -0.003,
+    0.010000000000000002
+   ],
+   "z_range_m": [
+    0.0010000000000000009,
+    0.019000000000000003
+   ],
+   "n_x_clamp_nodes": 0,
+   "n_z_clamp_nodes": 0,
+   "n_wall_nodes": 4,
+   "x_clamp_gap_over_h": null,
+   "z_clamp_gap_over_h": null
+  },
+  "sphere_mask": {
+   "mode": "symmetric",
+   "n_particles": 925,
+   "mean_offset_from_centre_m": [
+    3.7730235602495554e-17,
+    -2.6020852139652106e-18,
+    -6.5052130349130266e-18
+   ]
+  },
+  "mesh_path": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+  "best_mesh_path": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+  "device": "cuda",
+  "device_requested": "cuda",
+  "solver": {
+   "requested_device": "cuda",
+   "device": "cuda",
+   "cpu_fallback": false,
+   "class": "MPMSolver3DHyperelasticGPU",
+   "torch_device": "cuda",
+   "dtype": "torch.float64"
+  },
+  "kinematics": {
+   "velocity_gradient": "L",
+   "grid_node_spacing": "exact",
+   "gimp_gradient": "piecewise"
+  },
+  "material": {
+   "mu0_Pa": 404387.19942587515,
+   "K_Pa": 10000000.0,
+   "K_over_mu0": 24.728774833123808,
+   "coords": "log_stretch",
+   "blend": "triple",
+   "out_of_hull": "extrapolate",
+   "isochoric": true,
+   "degenerate_tol": 0.01,
+   "mu0_file_value": 404387.19942587515,
+   "mu0_units": "Pa",
+   "mu0_units_source": "file",
+   "coords_file": "log_stretch",
+   "mesh_schema_version": 2,
+   "small_strain": {
+    "amplitudes": [
+     0.001,
+     0.01,
+     0.05
+    ],
+    "shear_secant_over_mu0": [
+     1.0032724965751816,
+     1.003255942910719,
+     1.0028548424140271
+    ],
+    "uniaxial_secant_over_3mu0": [
+     1.0032672840561747,
+     1.0032489638316082,
+     1.0013393501915782
+    ],
+    "min_over_mu0": 1.0013393501915782,
+    "band": [
+     0.5,
+     2.0
+    ],
+    "status": "ok",
+    "status_basis": "one_sided",
+    "status_symmetric": "ok",
+    "one_sided": {
+     "shear_pos": [
+      1.0032724965751816,
+      1.003255942910719,
+      1.0028548424140271
+     ],
+     "shear_neg": [
+      1.0032724965751816,
+      1.003255942910719,
+      1.0028548424140271
+     ],
+     "uniaxial_tension": [
+      1.014193619019615,
+      1.0096277150608748,
+      0.9893633284617205
+     ],
+     "uniaxial_compression": [
+      0.9923402802548478,
+      0.9968033291539814,
+      1.0116427570033972
+     ]
+    },
+    "max_one_sided_dev": 0.014193619019615022,
+    "prestress_over_mu0": 0.0,
+    "rest_offset_over_mu0": 1.3219694011907819e-17,
+    "accuracy": "accurate",
+    "accuracy_tol": 0.25,
+    "mode": "warn"
+   },
+   "triangulation": "grid_bs",
+   "triangulation_info": {
+    "rule": "grid_bs",
+    "shear": 7.582408579786836e-05,
+    "shear_relative": 0.0001,
+    "tie_tol": 1e-08,
+    "n_points": 3631,
+    "n_simplices": 7059,
+    "n_ties": 3504,
+    "n_flipped": 1748,
+    "n_ties_unresolved": 0,
+    "sliver_ratio": 0.017693397585252298,
+    "n_degenerate": 0,
+    "n_pruned": 0
+   },
+   "faces_match_triangulation": true
+  },
+  "hertz_reference": {
+   "mu0_Pa": 404387.19942587515,
+   "K_Pa": 10000000.0,
+   "E_Pa": 1197026.1959108324,
+   "nu": 0.48004956340148613,
+   "mass_kg": 0.00010970441546335556,
+   "compressible": {
+    "E_star_Pa": 1555483.642138482,
+    "delta_max_m": 0.0029753065607749127,
+    "delta_over_R": 0.9917688535916376,
+    "F_max_N": 18.435817154045324,
+    "T_contact_s": 0.0004378163604180284
+   },
+   "incompressible": {
+    "E_star_Pa": 1617548.7977035006,
+    "delta_max_m": 0.002929105017460722,
+    "delta_over_R": 0.976368339153574,
+    "F_max_N": 18.7266101436096,
+    "T_contact_s": 0.0004310178033193453
+   },
+   "note": "Hertz is formally invalid for delta/R > ~0.1 (Tatara 1989 stiffening 1.5-2x at delta/R ~ 0.5); order-of-magnitude reference only."
+  },
+  "settings": {
+   "radius": 0.003,
+   "grid_spacing": 0.001,
+   "density": 970.0,
+   "v0": 20.0,
+   "K_Pa": 10000000.0,
+   "material_options": {
+    "flow-mesh-mu0-units": null,
+    "hyper-mesh-coords": "log_stretch",
+    "hyper-blend": "triple",
+    "hyper-out-of-hull": "extrapolate",
+    "hyper-allow-unphysical-K-ratio": false,
+    "hyper-small-strain-check": "warn",
+    "hyper-small-strain-status": "one_sided",
+    "hyper-small-strain-accuracy-tol": 0.25,
+    "hyper-mesh-triangulation": "grid_bs"
+   },
+   "mesh_sha256": "fc60a4f05546b070a758d85b23868ea2fc2d96c7b9b865a44ffa39ac3730db07",
+   "force_window_us": 2.5,
+   "onset_us": 5.0,
+   "contact_frac": 0.01,
+   "axis_radius": null,
+   "n_log": 100,
+   "n_frames": 26,
+   "energy": false
+  }
+ },
+ "level_3": {
+  "level": 3,
+  "subdivision": 4,
+  "n_particles": 26503,
+  "n_parent": 925,
+  "n_refined": 406,
+  "n_zone_parents": 406,
+  "n_zone": 25984,
+  "n_child": 25984,
+  "dt": 1e-07,
+  "num_steps": 6500,
+  "num_steps_run": 6500,
+  "t_end_s": 0.00065,
+  "t_end_run_s": 0.00065,
+  "truncated": false,
+  "frame_index_naming": true,
+  "frame_interval_steps": 250,
+  "n_frames": 26,
+  "max_vtk_frame": 26,
+  "vtk_written": false,
+  "n_vtk_frames": 0,
+  "log_every_steps": 65,
+  "n_log_samples": 100,
+  "wall_time_s": 541.8645153045654,
+  "setup_time_s": 0.2747039794921875,
+  "vtk_time_s": 0.0,
+  "diag_time_s": 4.224040985107422,
+  "step_time_ms": 82.71391912607046,
+  "total_mass_kg": 0.00011215624999999994,
+  "peak_F_momentum_N": 24.032430477514037,
+  "t_peak_F_momentum_s": 0.00010375,
+  "force_window_s": 2.4999999999999998e-06,
+  "onset_s": 4.9999999999999996e-06,
+  "onset_impulse_Ns": 0.00010407026351705014,
+  "onset_impulse_over_Mv0": 0.04639521360470335,
+  "peak_F_momentum_incl_onset_N": 36.473086041073806,
+  "peak_F_momentum_step_N": 24.0566756764523,
+  "impulse_y_Ns": 0.0037939768249020175,
+  "peak_F_wall_N": 28.726857343166493,
+  "peak_F_wall_definition": "legacy: total mass x |d<v_y>/dt| of the unweighted mean particle velocity at the log cadence",
+  "contact": {
+   "threshold_frac": 0.01,
+   "peak_N": 24.032430477514037,
+   "t_peak_s": 0.00010375,
+   "t_start_s": 1.2499999999999999e-06,
+   "t_end_s": 0.00035874999999999997,
+   "duration_s": 0.00035749999999999996,
+   "complete": true,
+   "v_rebound_mps": 13.82760055638468,
+   "v_rebound_time_s": 0.00065,
+   "restitution": 0.691380027819234,
+   "t_geometric_touch_s": 1.2500000000000185e-05
+  },
+  "v_cm_end_mps": 13.82760055638468,
+  "restitution_cm_end": 0.691380027819234,
+  "KE_ratio_end": 0.698315902297877,
+  "gap0_m": 0.0002500000000000037,
+  "delta_max_cm_m": 0.0013921905546010747,
+  "t_delta_max_s": 0.0001578,
+  "y_min_particles_m": 1.945276151655304e-05,
+  "peak_sig_max_Pa": 5781897.077257018,
+  "peak_sig_diff_Pa": 8573698.754229654,
+  "peak_sig_diff_definition": "spatial range: max_p sigma_1 - min_p sigma_3 (as before 2026-09-27)",
+  "peak_sig_diff_particle_Pa": 1729228.3799645635,
+  "peak_sig_yy_compressive_Pa": 5445753.46199147,
+  "r_perp_at_peak_sig_yy_m": 2.5257955065251657e-17,
+  "peak_sig_yy_axis_Pa": 1834830.9162518347,
+  "t_peak_sig_yy_axis_s": 1.95e-05,
+  "axis_radius_m": 0.0005,
+  "n_axis_particles": 1135,
+  "contact_phase_end_s": 0.00035874999999999997,
+  "peak_sig_max_contact_Pa": 3246604.7452118355,
+  "peak_sig_diff_particle_contact_Pa": 1729228.3799645635,
+  "peak_sig_diff_contact_Pa": 4660378.927007664,
+  "peak_sig_yy_compressive_contact_Pa": 3220317.6020647543,
+  "t_peak_sig_yy_compressive_contact_s": 4.5499999999999995e-05,
+  "r_perp_at_peak_sig_yy_contact_m": 0.0030114405360151288,
+  "peak_sig_yy_axis_contact_Pa": 1834830.9162518347,
+  "t_peak_sig_yy_axis_contact_s": 1.95e-05,
+  "symmetry": {
+   "d4_unmatched": 0,
+   "sig_yy_max_rel": 5.567532356325212e-13,
+   "sig_yy_lower_max_rel": 5.567532356325212e-13,
+   "disp_max_rel": 3.447417590989062e-13,
+   "at_peak_force": {
+    "t_s": 0.000104,
+    "sig_yy_max_rel": 9.076528894131113e-14,
+    "sig_yy_lower_max_rel": 9.076528894131113e-14,
+    "disp_max_rel": 5.3239244417168535e-14
+   },
+   "P_x_max_abs_over_Mv0": 8.552932295485056e-17,
+   "P_z_max_abs_over_Mv0": 7.552258097558547e-17
+  },
+  "timing": {
+   "constitutive_s": 477.57839731127024,
+   "constitutive_calls": 6500,
+   "material_eval_s": 463.71122762188315,
+   "material_eval_calls": 6500,
+   "material_eval_points": 172269500,
+   "query_s": 39.49024983868003,
+   "query_calls": 6500,
+   "query_points": 172269500,
+   "query_aux_s": 10.273502591997385,
+   "query_aux_calls": 13180,
+   "query_aux_points": 22638058,
+   "roundtrip_s": 13.867169689387083,
+   "roundtrip_ms_per_step": 2.1334107214441667,
+   "constitutive_ms_per_step": 73.47359958634927,
+   "material_eval_us_per_particle_step": 2.691777869105577,
+   "query_us_per_particle_step": 0.22923529608363657,
+   "cache_stats": {
+    "hits": 169918821,
+    "misses": 2350679,
+    "total": 172269500,
+    "hit_rate": 0.9863546419998898
+   },
+   "locate_benchmark": {
+    "n_calls": 129,
+    "n_points": 3418887,
+    "t_cached_s": 0.37508804723620415,
+    "t_uncached_s": 0.8444882221519947,
+    "n_hits": 3372942,
+    "n_agree": 3418887,
+    "cached_us_per_point": 0.10971057166738887,
+    "uncached_us_per_point": 0.24700676628153978,
+    "speedup": 2.251439970893541,
+    "hit_rate": 0.9865614160397813,
+    "agree_fraction": 1.0,
+    "bench_every": 50
+   },
+   "n_steps": 6500,
+   "n_particles": 26503
+  },
+  "cache_stats": {
+   "hits": 169918821,
+   "misses": 2350679,
+   "total": 172269500,
+   "hit_rate": 0.9863546419998898
+  },
+  "hull_stats": {
+   "n_queries": 172269500,
+   "n_outside": 0,
+   "outside_fraction": 0.0,
+   "max_outside_dist": 0.0,
+   "out_of_hull": "extrapolate",
+   "max_outside_dist_to": "hull",
+   "triangulation": "grid_bs"
+  },
+  "grid": {
+   "mode": "free",
+   "h": 0.001,
+   "particle_shift_xz_m": 0.006750000000000001,
+   "n_nodes": [
+    19,
+    14,
+    19
+   ],
+   "spacing_m": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "x_range_m": [
+    0.0009999999999999992,
+    0.019000000000000003
+   ],
+   "y_range_m": [
+    -0.003,
+    0.010000000000000002
+   ],
+   "z_range_m": [
+    0.0009999999999999992,
+    0.019000000000000003
+   ],
+   "n_x_clamp_nodes": 0,
+   "n_z_clamp_nodes": 0,
+   "n_wall_nodes": 4,
+   "x_clamp_gap_over_h": null,
+   "z_clamp_gap_over_h": null
+  },
+  "sphere_mask": {
+   "mode": "symmetric",
+   "n_particles": 925,
+   "mean_offset_from_centre_m": [
+    3.7730235602495554e-17,
+    -2.6020852139652106e-18,
+    -6.5052130349130266e-18
+   ]
+  },
+  "mesh_path": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+  "best_mesh_path": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+  "device": "cuda",
+  "device_requested": "cuda",
+  "solver": {
+   "requested_device": "cuda",
+   "device": "cuda",
+   "cpu_fallback": false,
+   "class": "MPMSolver3DHyperelasticGPU",
+   "torch_device": "cuda",
+   "dtype": "torch.float64"
+  },
+  "kinematics": {
+   "velocity_gradient": "L",
+   "grid_node_spacing": "exact",
+   "gimp_gradient": "piecewise"
+  },
+  "material": {
+   "mu0_Pa": 404387.19942587515,
+   "K_Pa": 10000000.0,
+   "K_over_mu0": 24.728774833123808,
+   "coords": "log_stretch",
+   "blend": "triple",
+   "out_of_hull": "extrapolate",
+   "isochoric": true,
+   "degenerate_tol": 0.01,
+   "mu0_file_value": 404387.19942587515,
+   "mu0_units": "Pa",
+   "mu0_units_source": "file",
+   "coords_file": "log_stretch",
+   "mesh_schema_version": 2,
+   "small_strain": {
+    "amplitudes": [
+     0.001,
+     0.01,
+     0.05
+    ],
+    "shear_secant_over_mu0": [
+     1.0032724965751816,
+     1.003255942910719,
+     1.0028548424140271
+    ],
+    "uniaxial_secant_over_3mu0": [
+     1.0032672840561747,
+     1.0032489638316082,
+     1.0013393501915782
+    ],
+    "min_over_mu0": 1.0013393501915782,
+    "band": [
+     0.5,
+     2.0
+    ],
+    "status": "ok",
+    "status_basis": "one_sided",
+    "status_symmetric": "ok",
+    "one_sided": {
+     "shear_pos": [
+      1.0032724965751816,
+      1.003255942910719,
+      1.0028548424140271
+     ],
+     "shear_neg": [
+      1.0032724965751816,
+      1.003255942910719,
+      1.0028548424140271
+     ],
+     "uniaxial_tension": [
+      1.014193619019615,
+      1.0096277150608748,
+      0.9893633284617205
+     ],
+     "uniaxial_compression": [
+      0.9923402802548478,
+      0.9968033291539814,
+      1.0116427570033972
+     ]
+    },
+    "max_one_sided_dev": 0.014193619019615022,
+    "prestress_over_mu0": 0.0,
+    "rest_offset_over_mu0": 1.3219694011907819e-17,
+    "accuracy": "accurate",
+    "accuracy_tol": 0.25,
+    "mode": "warn"
+   },
+   "triangulation": "grid_bs",
+   "triangulation_info": {
+    "rule": "grid_bs",
+    "shear": 7.582408579786836e-05,
+    "shear_relative": 0.0001,
+    "tie_tol": 1e-08,
+    "n_points": 3631,
+    "n_simplices": 7059,
+    "n_ties": 3504,
+    "n_flipped": 1748,
+    "n_ties_unresolved": 0,
+    "sliver_ratio": 0.017693397585252298,
+    "n_degenerate": 0,
+    "n_pruned": 0
+   },
+   "faces_match_triangulation": true
+  },
+  "hertz_reference": {
+   "mu0_Pa": 404387.19942587515,
+   "K_Pa": 10000000.0,
+   "E_Pa": 1197026.1959108324,
+   "nu": 0.48004956340148613,
+   "mass_kg": 0.00010970441546335556,
+   "compressible": {
+    "E_star_Pa": 1555483.642138482,
+    "delta_max_m": 0.0029753065607749127,
+    "delta_over_R": 0.9917688535916376,
+    "F_max_N": 18.435817154045324,
+    "T_contact_s": 0.0004378163604180284
+   },
+   "incompressible": {
+    "E_star_Pa": 1617548.7977035006,
+    "delta_max_m": 0.002929105017460722,
+    "delta_over_R": 0.976368339153574,
+    "F_max_N": 18.7266101436096,
+    "T_contact_s": 0.0004310178033193453
+   },
+   "note": "Hertz is formally invalid for delta/R > ~0.1 (Tatara 1989 stiffening 1.5-2x at delta/R ~ 0.5); order-of-magnitude reference only."
+  },
+  "settings": {
+   "radius": 0.003,
+   "grid_spacing": 0.001,
+   "density": 970.0,
+   "v0": 20.0,
+   "K_Pa": 10000000.0,
+   "material_options": {
+    "flow-mesh-mu0-units": null,
+    "hyper-mesh-coords": "log_stretch",
+    "hyper-blend": "triple",
+    "hyper-out-of-hull": "extrapolate",
+    "hyper-allow-unphysical-K-ratio": false,
+    "hyper-small-strain-check": "warn",
+    "hyper-small-strain-status": "one_sided",
+    "hyper-small-strain-accuracy-tol": 0.25,
+    "hyper-mesh-triangulation": "grid_bs"
+   },
+   "mesh_sha256": "fc60a4f05546b070a758d85b23868ea2fc2d96c7b9b865a44ffa39ac3730db07",
+   "force_window_us": 2.5,
+   "onset_us": 5.0,
+   "contact_frac": 0.01,
+   "axis_radius": null,
+   "n_log": 100,
+   "n_frames": 26,
+   "energy": false
+  }
+ }
+}

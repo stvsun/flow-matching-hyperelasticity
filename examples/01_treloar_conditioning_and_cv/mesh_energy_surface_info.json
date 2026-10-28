@@ -1,0 +1,120 @@
+{
+ "mesh": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+ "kind": "posterior_mean",
+ "n_members": 20,
+ "coords": "log_stretch",
+ "n_vertices": 3631,
+ "N_F": 7059,
+ "grid_shape": [
+  64,
+  64
+ ],
+ "axis1_range": [
+  0.5,
+  5.25
+ ],
+ "axis3_range": [
+  0.09,
+  2.0
+ ],
+ "axis_spacing": {
+  "lambda1": "other",
+  "lambda3": "other"
+ },
+ "bounds": [
+  0.09,
+  5.25
+ ],
+ "bounds_source": "database",
+ "n_admissible": 3631,
+ "mu0_MPa": 0.40438719942587514,
+ "reference_patch": {
+  "model": "mooney",
+  "radii": [
+   0.15,
+   0.25
+  ],
+  "c2": 0.07730436655330002,
+  "fit_radii": [
+   0.05,
+   0.3
+  ]
+ },
+ "W_over_mu0_range": [
+  0.0,
+  14.061901781882796
+ ],
+ "W_over_mu0_at_vertex_nearest_reference": 0.0,
+ "vertex_nearest_reference": [
+  1.0,
+  1.0
+ ],
+ "checks": {
+  "faces_are_grid_bs": true,
+  "triangulation_meta": "grid_bs",
+  "db_axes_equal_mesh_axes": true,
+  "db_mask_equals_mesh_vertices": true,
+  "db_bounds_source": "metadata.admissibility_bounds"
+ },
+ "db": {
+  "path": "/raid/ws2414/experiments/20260927_graded/data/G3/db/hyperelastic_db.npz",
+  "record": {
+   "signature": "49477989276e2c865f398b47f25f222a571e799884bde8cc8580810d40513fb8",
+   "representation": "principal_stretch",
+   "shape": [
+    64,
+    64
+   ],
+   "x1_range": [
+    0.5,
+    5.25
+   ],
+   "x2_range": [
+    0.09,
+    2.0
+   ],
+   "spacing": {
+    "x1": "other",
+    "x2": "other"
+   },
+   "n_admissible": 3631,
+   "mask_sha256": "b45ccd59b71c17b4e369f76f060bbe404acd4cba6ed1a786e16c8e57a0dbcacd"
+  }
+ },
+ "panel_a": {
+  "W_clip": 4.253012239933014,
+  "iso_levels": [
+   0.708835373322169,
+   1.417670746644338,
+   2.126506119966507,
+   2.835341493288676,
+   3.5441768666108446,
+   4.253012239933014
+  ]
+ },
+ "panel_b": {
+  "zoom_halfwidth_log": 0.35,
+  "n_faces_shown": 392,
+  "patch_radii_drawn": [
+   0.15,
+   0.25
+  ],
+  "W_reference": 0.0
+ },
+ "W_units": "MPa",
+ "axis_scales": {
+  "lambda1": "linear",
+  "lambda3": "log"
+ },
+ "provenance": {
+  "git_commit": null,
+  "git_dirty": null,
+  "source_snapshot_commit": null,
+  "command": "/home/ws2414/MPM_integrated_solver/flow_hyperelastic_v2/.venv/bin/python manuscript/figures_src/gen_fig3_mesh_surface.py --mesh /raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz --db_path /raid/ws2414/experiments/20260927_graded/data/G3/db/hyperelastic_db.npz --out_stem /raid/ws2414/experiments/argon_flowmatching/figtab_out/fig4/mesh_energy_surface --info_out /raid/ws2414/experiments/argon_flowmatching/figtab_out/fig4/mesh_energy_surface_info.json",
+  "numpy": "1.24.4",
+  "scipy": "1.10.1",
+  "python": "3.8.10",
+  "host": "EULER-Civil",
+  "created_utc": "2026-10-28T15:03:17Z"
+ }
+}

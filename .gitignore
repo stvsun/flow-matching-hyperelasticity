@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.lake/
+*.olean
+*.ilean
+*.trace
+*.vtk
+*.vtp
+*.pt
+*.pth

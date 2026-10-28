@@ -1,0 +1,42 @@
+{
+ "grid": "G3",
+ "candidate": "X14 (grid design of 2026-09-26, designer A)",
+ "use": "curate_treloar_principal_db.py --N 64 --axis_l1_file G3_X14_lambda1.npy --axis_l3_file G3_X14_lambda3.npy --lam_bound_min 0.09 --lam_bound_max 5.25 --eq_lam_max auto (plus the shipped recipe flags)",
+ "definition": "the arrays in these files are the definition of the grid; the construction below documents how they were built (numpy 1.24.4 on Euler), it is not re-run",
+ "files": {
+  "lambda1": {
+   "file": "G3_X14_lambda1.npy",
+   "sha256": "43565f90854d0451fac602239d217a0335a9e903c0cf530149376c37e090d090",
+   "array_sha256": "db37f8fefd2c853c7d785212b86b2e40852c0a9902529b0f9e7027456c2db09d",
+   "n": 64,
+   "range": [
+    0.5,
+    5.25
+   ],
+   "index_of_lambda_1": 14
+  },
+  "lambda3": {
+   "file": "G3_X14_lambda3.npy",
+   "sha256": "3bd4c28bbd315ed33ba0815f3e77e8d1b387601577865fe8d42d1ddee812ed82",
+   "array_sha256": "34e5b5211de7293635981ef936bb6ba946bbcc0625b908db867649b85e717703",
+   "n": 64,
+   "range": [
+    0.09,
+    2.0
+   ],
+   "index_of_lambda_1": 49
+  }
+ },
+ "admissibility_bounds": [
+  0.09,
+  5.25
+ ],
+ "n_admissible": 3631,
+ "construction": {
+  "delta": "ln(2)/14 = 0.0495105129",
+  "lambda1": "exp(k*delta) for k = -14..11 (0.5 .. 1.7239456, lambda = 1 at index 14), then 38 tail intervals on (1.7239456, 5.25] with spacing s(lambda) = delta*softmin(lambda, lambda_c; tau), softmin(a, b; tau) = b - tau*ln(1 + exp((b - a)/tau)), tau = 0.05, lambda_c = 1.8789349 solved so that 38 intervals fit (nodes = inverse of the cumulative count integral of dlambda/s, trapezoid rule on 400001 points; last node pinned to 5.25; last spacing 0.09303)",
+  "lambda3": "25 intervals from 0.09 to exp(-24*delta) = 0.3047534 with log spacing delta + (p - delta)*(1 - exp(-(d/0.3)^2)), d = distance in ln(lambda) from ln 0.3047534, p = 0.0485886 solved; then exp(k*delta) for k = -24..14 (0.3047534 .. 2, lambda = 1 at index 49)",
+  "lattice": "for lambda1 in [0.5, 1.7239456] and lambda3 in [0.3047534, 2] both axes are exactly exp(k*delta) with one delta, so the node set there is closed under the six permutations of (ln l1, ln l2, ln l3) and the log mesh is uniform",
+  "builder": "axes_designA.build_commensurate(14) (m1 = 11, tau1 = 0.05, m3 = 24, w3 = 0.3), /raid/ws2414/experiments/20260926_grid3/designA/scripts/axes_designA.py; source arrays /raid/ws2414/experiments/20260926_grid3/designA/axes/X14_axis{1,3}.npy (byte-identical)"
+ }
+}

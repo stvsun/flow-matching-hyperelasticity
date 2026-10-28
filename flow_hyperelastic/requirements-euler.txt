@@ -1,0 +1,10 @@
+# The verified Euler stack of the canonical training and evaluation runs
+# (CANONICAL_MODEL.json training_record.versions; the env of every run_manifest.json):
+# Python 3.8.10, CUDA 12.1 wheels.
+#   python3.8 -m venv .venv && .venv/bin/pip install -r requirements-euler.txt
+# Only these four versions are recorded; other packages (matplotlib for the plotting
+# scripts, the optional ones in requirements.txt) are not pinned here.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.4.1+cu121
+numpy==1.24.4
+scipy==1.10.1
