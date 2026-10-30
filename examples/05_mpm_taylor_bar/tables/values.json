@@ -1,122 +1,122 @@
 {
  "TB_SIG": {
-  "value": "3.741 \\pm 0.004",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "3.740 \\pm 0.003",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_SIG",
   "note": "MPa"
  },
  "TB_SIGDIFF": {
-  "value": "2.787 \\pm 0.017",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "2.795 \\pm 0.014",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_SIGDIFF",
   "note": "MPa"
  },
  "TB_DMAX": {
-  "value": "-35.29 \\pm 0.14",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "-35.24 \\pm 0.09",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_DMAX",
   "note": "um"
  },
  "TB_VRATIO": {
-  "value": "0.6920 \\pm 0.0013",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "0.6923 \\pm 0.0008",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_VRATIO"
  },
  "TB_JMIN": {
-  "value": "0.6604",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "0.6603",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_JMIN"
  },
  "TB_ERES": {
   "value": "0.00321",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_ERES"
  },
  "TB_F": {
-  "value": "18.49 \\pm 0.10",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "18.44 \\pm 0.06",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_F",
   "note": "N, full bar"
  },
  "TB_DECEL": {
-  "value": "1.412 \\pm 0.008",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "1.408 \\pm 0.005",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_DECEL",
   "note": "1e5 m/s^2"
  },
  "TB_VCM": {
-  "value": "0.6729 \\pm 0.0013",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "0.6732 \\pm 0.0008",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_VCM"
  },
  "TB_SPREAD": {
-  "value": "0.1--0.6\\,\\%",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "0.1--0.5\\,\\%",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_SPREAD"
  },
  "TB_NH_DIFF": {
-  "value": "5.5\\,\\%",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
+  "value": "5.8\\,\\%",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
   "key": "tokens.TB_NH_DIFF"
  },
  "TB_SIG_NH_RATIO": {
   "value": "0.999",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
-  "key": "sets.T_argon_v2_G3_s2027.members.peak_sig_Pa.mean / refs.nh_analytic.peak_sig_Pa"
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
+  "key": "sets.T_argon_v2_G3_s2027_ft3600.members.peak_sig_Pa.mean / refs.nh_analytic.peak_sig_Pa"
  },
  "TB_NH_DIFF_DETAIL": {
   "value": {
-   "peak_sig_Pa": "-0.11 %",
-   "peak_sig_diff_Pa": "+5.47 %",
-   "d_max_um": "+0.87 %",
-   "v_ratio": "-0.37 %",
-   "J_min": "-0.19 %",
-   "energy_residual_max": "-8.42 %",
-   "peak_F_full_N": "-0.36 %",
-   "peak_decel_cm_mps2": "-0.36 %"
+   "peak_sig_Pa": "-0.12 %",
+   "peak_sig_diff_Pa": "+5.77 %",
+   "d_max_um": "+1.02 %",
+   "v_ratio": "-0.33 %",
+   "J_min": "-0.21 %",
+   "energy_residual_max": "-8.63 %",
+   "peak_F_full_N": "-0.58 %",
+   "peak_decel_cm_mps2": "-0.58 %"
   },
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
-  "key": "sets.T_argon_v2_G3_s2027.vs_ref.nh_analytic"
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
+  "key": "sets.T_argon_v2_G3_s2027_ft3600.vs_ref.nh_analytic"
  },
  "TB_ERES_OVER_NH": {
-  "value": "0.916",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
-  "key": "sets.T_argon_v2_G3_s2027.members.energy_residual_max.mean / refs.nh_analytic.energy_residual_max",
+  "value": "0.914",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
+  "key": "sets.T_argon_v2_G3_s2027_ft3600.members.energy_residual_max.mean / refs.nh_analytic.energy_residual_max",
   "note": "TB_ERES_SENTENCE is needed only if this is well above 1 (G1 scratch: about 1.2)"
  },
  "TB_NH_MESH_DIFF": {
-  "value": "5.5\\,\\%",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
-  "key": "sets.T_argon_v2_G3_s2027.vs_ref.nh_mesh.max_abs_rel"
+  "value": "5.8\\,\\%",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
+  "key": "sets.T_argon_v2_G3_s2027_ft3600.vs_ref.nh_mesh.max_abs_rel"
  },
  "TB_SIG_RATIO": {
   "value": "1.23",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json ; /raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027/000/meta.json",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json ; /raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600/000/meta.json",
   "key": "members.peak_sig_Pa.mean / (density * c0 * v0), c0 = sqrt((K + 4 mu0/3)/rho)"
  },
  "T_RT": {
   "value": "0.288",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027/000/meta.json",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600/000/meta.json",
   "key": "derived: T_RT_ms (K, mu0, density, v0, bar_length, grid_spacing, dt)"
  },
  "RHOC0V0": {
   "value": "3.03",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027/000/meta.json",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600/000/meta.json",
   "key": "derived: RHOC0V0_MPa (K, mu0, density, v0, bar_length, grid_spacing, dt)"
  },
  "CFL_TB": {
   "value": "0.0042",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027/000/meta.json",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600/000/meta.json",
   "key": "derived: CFL_TB (K, mu0, density, v0, bar_length, grid_spacing, dt)"
  },
  "MACH_DIL": {
   "value": "0.288",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027/000/meta.json",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600/000/meta.json",
   "key": "derived: MACH_DIL (K, mu0, density, v0, bar_length, grid_spacing, dt)"
  },
  "MACH_ROD": {
   "value": "0.85",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027/000/meta.json",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600/000/meta.json",
   "key": "derived: MACH_ROD (K, mu0, density, v0, bar_length, grid_spacing, dt)"
  },
  "_constants": {
@@ -139,11 +139,11 @@
   "driver_defaults_used": []
  },
  "_meta": {
-  "generated_utc": "2026-10-28T15:01:07Z",
-  "summary": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json",
-  "summary_sha256": "a51964b6a6330cf057f02b1ef77a500da8b7305ce462402b5c72981a82fc1e6a",
-  "meta_json": "/raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027/000/meta.json",
-  "primary": "T_argon_v2_G3_s2027",
+  "generated_utc": "2026-10-30T08:36:18Z",
+  "summary": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json",
+  "summary_sha256": "9ca1d9f8d52f1bcd6bbf2db92efb89bd1ec3a34f29b6d6fa7a57f124e972bbc5",
+  "meta_json": "/raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600/000/meta.json",
+  "primary": "T_argon_v2_G3_s2027_ft3600",
   "n_members": 20,
   "window_ms": 0.1,
   "force_window_us": 2.0,

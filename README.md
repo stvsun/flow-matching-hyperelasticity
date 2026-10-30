@@ -28,7 +28,7 @@ Pretrained model checkpoints, the literature-curated training database, and cach
 pip install -r requirements.txt
 ```
 
-Download the pretrained checkpoint (`model_best.pt`) and database (`hyperelastic_treloar_Cf_G3.npz`) from [`stvsun/flow-matching-hyperelastic`](https://huggingface.co/stvsun/flow-matching-hyperelastic).
+Download the pretrained canonical checkpoint (`canonical/checkpoint_selected.pt`, selected at epoch 11,237) and database (`hyperelastic_treloar_Cf_G3.npz`) from [`stvsun/flow-matching-hyperelastic`](https://huggingface.co/stvsun/flow-matching-hyperelastic).
 
 ---
 
@@ -42,12 +42,33 @@ python hyperelastic_database/curate_treloar_principal_db.py \
     --grid-spec hyperelastic_database/grid_axes/G3_X14.json \
     --out hyperelastic_treloar_Cf_G3.npz
 
-# Train the conditional rectified flow-matching velocity network
+# Stage 1: Initial training (5,600 epochs, lr=3e-4)
 PYTHONPATH=flow_hyperelastic python -m train_flow \
     --data-path hyperelastic_treloar_Cf_G3.npz \
     --use-point-branch \
     --stress-loss-mode x1_hat \
     --epochs 5600 \
+    --lr 3e-4 \
+    --save-dir checkpoints/stage1
+
+# Stage 2: Warm-start cosine continuation (epochs 5,601 -> 8,417, lr=5e-5)
+PYTHONPATH=flow_hyperelastic python -m train_flow \
+    --data-path hyperelastic_treloar_Cf_G3.npz \
+    --use-point-branch \
+    --stress-loss-mode x1_hat \
+    --resume-from checkpoints/stage1/checkpoint_last.pt \
+    --epochs 8417 \
+    --lr 5e-5 \
+    --save-dir checkpoints/stage2
+
+# Stage 3: Second warm-start cosine fine-tuning (epochs 8,418 -> 12,017, lr=2e-5; canonical epoch 11,237)
+PYTHONPATH=flow_hyperelastic python -m train_flow \
+    --data-path hyperelastic_treloar_Cf_G3.npz \
+    --use-point-branch \
+    --stress-loss-mode x1_hat \
+    --resume-from checkpoints/stage2/checkpoint_last.pt \
+    --epochs 12017 \
+    --lr 2e-5 \
     --save-dir checkpoints/flow_matching
 ```
 
@@ -56,7 +77,7 @@ PYTHONPATH=flow_hyperelastic python -m train_flow \
 ```bash
 # Run Suites T (Treloar), S0 (130 laws noise-free), S1 (130 laws noisy CV), and V (held-out)
 PYTHONPATH=flow_hyperelastic python -m experiment_v2 \
-    --checkpoint checkpoints/flow_matching/model_best.pt \
+    --checkpoint checkpoints/flow_matching/checkpoint_selected.pt \
     --out-dir examples/03_synthetic_suites_and_ablation/harness_G3 \
     --phase all
 

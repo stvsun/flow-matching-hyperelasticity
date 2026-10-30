@@ -1,5 +1,5 @@
 {
- "mesh": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz",
+ "mesh": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027_ft3600/sample_mean.npz",
  "kind": "posterior_mean",
  "n_members": 20,
  "coords": "log_stretch",
@@ -34,7 +34,7 @@
    0.15,
    0.25
   ],
-  "c2": 0.07730436655330002,
+  "c2": 0.08921563856742075,
   "fit_radii": [
    0.05,
    0.3
@@ -42,7 +42,7 @@
  },
  "W_over_mu0_range": [
   0.0,
-  14.061901781882796
+  14.05808047848649
  ],
  "W_over_mu0_at_vertex_nearest_reference": 0.0,
  "vertex_nearest_reference": [
@@ -82,14 +82,14 @@
   }
  },
  "panel_a": {
-  "W_clip": 4.253012239933014,
+  "W_clip": 4.24230682849884,
   "iso_levels": [
-   0.708835373322169,
-   1.417670746644338,
-   2.126506119966507,
-   2.835341493288676,
-   3.5441768666108446,
-   4.253012239933014
+   0.70705113808314,
+   1.41410227616628,
+   2.12115341424942,
+   2.82820455233256,
+   3.5352556904157,
+   4.24230682849884
   ]
  },
  "panel_b": {
@@ -110,11 +110,11 @@
   "git_commit": null,
   "git_dirty": null,
   "source_snapshot_commit": null,
-  "command": "/home/ws2414/MPM_integrated_solver/flow_hyperelastic_v2/.venv/bin/python manuscript/figures_src/gen_fig3_mesh_surface.py --mesh /raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027/sample_mean.npz --db_path /raid/ws2414/experiments/20260927_graded/data/G3/db/hyperelastic_db.npz --out_stem /raid/ws2414/experiments/argon_flowmatching/figtab_out/fig4/mesh_energy_surface --info_out /raid/ws2414/experiments/argon_flowmatching/figtab_out/fig4/mesh_energy_surface_info.json",
+  "command": "/home/ws2414/MPM_integrated_solver/flow_hyperelastic_v2/.venv/bin/python manuscript/figures_src/gen_fig3_mesh_surface.py --mesh /raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027_ft3600/sample_mean.npz --db_path /raid/ws2414/experiments/20260927_graded/data/G3/db/hyperelastic_db.npz --out_stem /raid/ws2414/experiments/argon_flowmatching/figtab_out_ft3600/fig4/mesh_energy_surface --info_out /raid/ws2414/experiments/argon_flowmatching/figtab_out_ft3600/fig4/mesh_energy_surface_info.json",
   "numpy": "1.24.4",
   "scipy": "1.10.1",
   "python": "3.8.10",
   "host": "EULER-Civil",
-  "created_utc": "2026-10-28T15:03:17Z"
+  "created_utc": "2026-10-30T08:26:00Z"
  }
 }

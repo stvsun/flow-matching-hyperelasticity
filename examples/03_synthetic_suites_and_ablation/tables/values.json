@@ -1,7 +1,7 @@
 {
  "BE_FRAC_S0": {
   "shown": "0.0000/0.0000/0.0000",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=S0, kind=flow, checkpoint=ArgonV2, sampler=base, corrector=none, evaluator=mesh_log} .be_member_median_full",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=S0, kind=flow, checkpoint=ArgonV2FT, sampler=base, corrector=none, evaluator=mesh_log} .be_member_median_full",
   "value": [
    0.0,
    0.0,
@@ -10,7 +10,7 @@
  },
  "BE_FRAC_S1": {
   "shown": "0.0000/0.0000/0.0000",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=S1, kind=flow, checkpoint=ArgonV2, sampler=base, corrector=none, evaluator=mesh_log} .be_member_median_full",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=S1, kind=flow, checkpoint=ArgonV2FT, sampler=base, corrector=none, evaluator=mesh_log} .be_member_median_full",
   "value": [
    0.0,
    0.0,
@@ -19,7 +19,7 @@
  },
  "BE_FRAC_T": {
   "shown": "0.0000/0.0000/0.0000",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=T, kind=flow, checkpoint=ArgonV2, sampler=base, corrector=none, evaluator=mesh_log} .be_member_median_full",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=T, kind=flow, checkpoint=ArgonV2FT, sampler=base, corrector=none, evaluator=mesh_log} .be_member_median_full",
   "value": [
    0.0,
    0.0,
@@ -27,60 +27,60 @@
   ]
  },
  "COV90_CAL_S0": {
-  "shown": "0.95/0.94/1.00",
+  "shown": "0.99/1.00/1.00",
   "value": [
-   0.9517328825021133,
-   0.941251056635672,
-   0.996196111580727
+   0.988334742180896,
+   1.0,
+   1.0
   ]
  },
  "COV90_CAL_S1": {
-  "shown": "0.91/0.91/0.91",
+  "shown": "0.91/0.92/0.92",
   "value": [
-   0.9111888111888112,
-   0.9096153846153846,
-   0.9076923076923077
+   0.9076923076923077,
+   0.916025641025641,
+   0.9205128205128205
   ]
  },
  "COV90_CAL_T": {
-  "shown": "0.33/0.47/0.33",
+  "shown": "0.36/0.58/0.44",
   "value": [
-   0.3333333333333333,
-   0.4722222222222222,
-   0.3333333333333333
+   0.36363636363636365,
+   0.5833333333333334,
+   0.4444444444444444
   ]
  },
  "COV90_RAW_T": {
-  "shown": "0.18/0.47/0.33",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/conformal.csv {suite=T, level=0.9, fit_suite=V, checkpoint=ArgonV2} .empirical_coverage",
+  "shown": "0.09/0.44/0.22",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/conformal.csv {suite=T, level=0.9, fit_suite=V, checkpoint=ArgonV2FT} .empirical_coverage",
   "value": [
-   0.18181818181818182,
-   0.4722222222222222,
-   0.3333333333333333
+   0.09090909090909091,
+   0.4444444444444444,
+   0.2222222222222222
   ]
  },
  "CRPS_T": {
-  "shown": "1.26/0.75/2.00",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=T, kind=flow, checkpoint=ArgonV2, sampler=base, corrector=none, evaluator=mesh_log} .crps_pct",
+  "shown": "1.25/0.79/2.28",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=T, kind=flow, checkpoint=ArgonV2FT, sampler=base, corrector=none, evaluator=mesh_log} .crps_pct",
   "value": [
-   1.2611282611618304,
-   0.7537382269315486,
-   2.001387472309504
+   1.2533403258133753,
+   0.785741344062152,
+   2.28365318357296
   ]
  },
  "D_FLOW_OG6_T": {
   "ci": [
    [
-    0.2570580813360289,
-    1.1798151841994067
+    0.18256548093140493,
+    1.076822404844514
    ],
    [
-    -0.2425214147601459,
-    0.6636580197489783
+    -0.24651075249882703,
+    0.6953716853535926
    ],
    [
-    -3.492503207343136,
-    1.5904566091232457
+    -3.2285054458387323,
+    1.8543303878404171
    ]
   ],
   "excludes_zero": [
@@ -88,11 +88,11 @@
    false,
    false
   ],
-  "shown": "+0.72*/+0.25/-0.96",
+  "shown": "+0.63*/+0.27/-0.70",
   "value": [
-   0.7179235903400882,
-   0.24881522423480817,
-   -0.9589011618185497
+   0.6312842725906078,
+   0.2724025611421709,
+   -0.7022097848691669
   ]
  },
  "FLOOR_OG72_T": {
@@ -194,12 +194,12 @@
    "T/uniaxial": 1.499453838851969
   },
   "canonical": {
-   "S1/equibiaxial": 0.851504637962018,
-   "S1/pure_shear": 0.6292917553676661,
-   "S1/uniaxial": 0.5539975063450118,
-   "T/equibiaxial": 2.7523492142156747,
-   "T/pure_shear": 1.108023128253245,
-   "T/uniaxial": 1.6655381453536877
+   "S1/equibiaxial": 0.9143888879066568,
+   "S1/pure_shear": 0.6382794114318617,
+   "S1/uniaxial": 0.5663385188971833,
+   "T/equibiaxial": 3.0090405911650575,
+   "T/pure_shear": 1.1316104651606076,
+   "T/uniaxial": 1.5788988276042073
   },
   "shipped": {
    "S1/equibiaxial": 3.6817107576209005,
@@ -211,53 +211,53 @@
   }
  },
  "MAXERR_FLOW_T": {
-  "shown": "2.92/2.01/5.09",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=T, kind=flow, checkpoint=ArgonV2, sampler=base, corrector=none, evaluator=mesh_log} .max_err_pct",
+  "shown": "2.73/2.06/5.62",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=T, kind=flow, checkpoint=ArgonV2FT, sampler=base, corrector=none, evaluator=mesh_log} .max_err_pct",
   "value": [
-   2.916709306858253,
-   2.011649681464574,
-   5.093810282833704
+   2.732445029374629,
+   2.064462471334871,
+   5.618031842927341
   ]
  },
  "NRMSE_BIAS_T": {
-  "shown": "1.66/1.11/2.75",
-  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=T, kind=flow, checkpoint=ArgonV2, sampler=base, corrector=none, evaluator=mesh_log} .nrmse_bias",
+  "shown": "1.58/1.13/3.01",
+  "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv {suite=T, kind=flow, checkpoint=ArgonV2FT, sampler=base, corrector=none, evaluator=mesh_log} .nrmse_bias",
   "value": [
-   1.6648566449103361,
-   1.1070491620427634,
-   2.751392271830353
+   1.5785369166721106,
+   1.131061400769619,
+   3.0086448231415144
   ]
  },
  "NRMSE_FLOW_S0": {
-  "shown": "0.64/0.54/0.51",
+  "shown": "0.29/0.18/0.22",
   "value": [
-   0.6437738364164043,
-   0.5406498786686499,
-   0.5115935762815015
+   0.29217658012198433,
+   0.17586084273615565,
+   0.21666011468554852
   ]
  },
  "NRMSE_FLOW_S1": {
-  "shown": "0.55/0.63/0.85",
+  "shown": "0.57/0.64/0.91",
   "value": [
-   0.5539975063450118,
-   0.6292917553676661,
-   0.851504637962018
+   0.5663385188971833,
+   0.6382794114318617,
+   0.9143888879066568
   ]
  },
  "NRMSE_FLOW_T": {
-  "shown": "1.67/1.11/2.75",
+  "shown": "1.58/1.13/3.01",
   "value": [
-   1.6655381453536877,
-   1.108023128253245,
-   2.7523492142156747
+   1.5788988276042073,
+   1.1316104651606076,
+   3.0090405911650575
   ]
  },
  "NRMSE_FLOW_V": {
-  "shown": "0.56/0.63/0.87",
+  "shown": "0.58/0.65/0.95",
   "value": [
-   0.5617850044705539,
-   0.6269969641667789,
-   0.8681291820285408
+   0.5797399092776363,
+   0.6544663598820502,
+   0.949873744368036
   ]
  },
  "NRMSE_NH_S0": {
@@ -362,147 +362,147 @@
   ],
   "value": {
    "Alexander": {
-    "S0_flow_equibiaxial": 0.57874660635073,
-    "S0_flow_pure_shear": 0.3581120932206903,
-    "S0_flow_uniaxial": 0.48118837927888336,
+    "S0_flow_equibiaxial": 0.278422734366791,
+    "S0_flow_pure_shear": 0.13134547964834503,
+    "S0_flow_uniaxial": 0.37725817652853877,
     "S1_floor_equibiaxial": 0.14905474212287906,
     "S1_floor_pure_shear": 0.06085247927763186,
     "S1_floor_uniaxial": 0.059182802727287175,
-    "S1_flow_equibiaxial": 0.33942555182439743,
-    "S1_flow_pure_shear": 0.44551942470703915,
-    "S1_flow_uniaxial": 0.30540285519994237
+    "S1_flow_equibiaxial": 0.3826518369284898,
+    "S1_flow_pure_shear": 0.42414103531699154,
+    "S1_flow_uniaxial": 0.3107412443975533
    },
    "Arruda-Boyce": {
-    "S0_flow_equibiaxial": 0.6093326376716753,
-    "S0_flow_pure_shear": 0.4627820060079439,
-    "S0_flow_uniaxial": 0.4037488006028851,
+    "S0_flow_equibiaxial": 0.14701634673481528,
+    "S0_flow_pure_shear": 0.13153331551432174,
+    "S0_flow_uniaxial": 0.21539580945053255,
     "S1_floor_equibiaxial": 0.127569818257862,
     "S1_floor_pure_shear": 0.04269858089189987,
     "S1_floor_uniaxial": 0.03865114808511239,
-    "S1_flow_equibiaxial": 0.621524724281701,
-    "S1_flow_pure_shear": 0.6322904842566976,
-    "S1_flow_uniaxial": 0.45184385422789425
+    "S1_flow_equibiaxial": 0.6481191067610169,
+    "S1_flow_pure_shear": 0.6774085944861646,
+    "S1_flow_uniaxial": 0.4815565832551033
    },
    "Carroll": {
-    "S0_flow_equibiaxial": 0.34502919984315233,
-    "S0_flow_pure_shear": 0.4810983360572566,
-    "S0_flow_uniaxial": 0.5295510543122968,
+    "S0_flow_equibiaxial": 0.1430853325367649,
+    "S0_flow_pure_shear": 0.13833507277873575,
+    "S0_flow_uniaxial": 0.2281605469626867,
     "S1_floor_equibiaxial": 0.10209684156891359,
     "S1_floor_pure_shear": 0.04442753503250644,
     "S1_floor_uniaxial": 0.04136371468568961,
-    "S1_flow_equibiaxial": 0.8554953253827984,
-    "S1_flow_pure_shear": 0.6273164065395137,
-    "S1_flow_uniaxial": 0.4953963559576146
+    "S1_flow_equibiaxial": 1.0734888737754564,
+    "S1_flow_pure_shear": 0.5712590999267062,
+    "S1_flow_uniaxial": 0.47410180054091533
    },
    "Gent": {
-    "S0_flow_equibiaxial": 0.5121207655088529,
-    "S0_flow_pure_shear": 0.4347370452475074,
-    "S0_flow_uniaxial": 0.44009352149422043,
+    "S0_flow_equibiaxial": 0.18831398944640923,
+    "S0_flow_pure_shear": 0.2001608399109914,
+    "S0_flow_uniaxial": 0.32056285780617977,
     "S1_floor_equibiaxial": 0.1291131086838687,
     "S1_floor_pure_shear": 0.04494858156781172,
     "S1_floor_uniaxial": 0.04093760589926884,
-    "S1_flow_equibiaxial": 0.5777088959740682,
-    "S1_flow_pure_shear": 0.6668932804828411,
-    "S1_flow_uniaxial": 0.5385813677709839
+    "S1_flow_equibiaxial": 0.6383833307683494,
+    "S1_flow_pure_shear": 0.6864813567293104,
+    "S1_flow_uniaxial": 0.5596523908223826
    },
    "Gent-Thomas": {
-    "S0_flow_equibiaxial": 0.6207898528951687,
-    "S0_flow_pure_shear": 0.5156894748344315,
-    "S0_flow_uniaxial": 0.4609872487431538,
+    "S0_flow_equibiaxial": 0.19607708627769804,
+    "S0_flow_pure_shear": 0.12695019973257754,
+    "S0_flow_uniaxial": 0.15400676757586668,
     "S1_floor_equibiaxial": 0.12429273593448664,
     "S1_floor_pure_shear": 0.03984589982484063,
     "S1_floor_uniaxial": 0.035644770377605335,
-    "S1_flow_equibiaxial": 1.1601369354458015,
-    "S1_flow_pure_shear": 0.4523099420517057,
-    "S1_flow_uniaxial": 0.3908228696103188
+    "S1_flow_equibiaxial": 1.29034426129208,
+    "S1_flow_pure_shear": 0.49421299649941625,
+    "S1_flow_uniaxial": 0.39716201027498443
    },
    "Haines-Wilson": {
-    "S0_flow_equibiaxial": 0.5061597069375247,
-    "S0_flow_pure_shear": 0.3988698189304827,
-    "S0_flow_uniaxial": 0.43251224016408446,
+    "S0_flow_equibiaxial": 0.2242206292415116,
+    "S0_flow_pure_shear": 0.13476986494648419,
+    "S0_flow_uniaxial": 0.17225612242147986,
     "S1_floor_equibiaxial": 0.12102757188273308,
     "S1_floor_pure_shear": 0.04063037197055724,
     "S1_floor_uniaxial": 0.03602757741470476,
-    "S1_flow_equibiaxial": 0.8855551281613089,
-    "S1_flow_pure_shear": 0.5067017455138424,
-    "S1_flow_uniaxial": 0.38647571900760863
+    "S1_flow_equibiaxial": 0.8848915951163961,
+    "S1_flow_pure_shear": 0.5258516420331337,
+    "S1_flow_uniaxial": 0.41274246423714267
    },
    "Hart-Smith": {
-    "S0_flow_equibiaxial": 0.399605503961587,
-    "S0_flow_pure_shear": 0.5185537071427622,
-    "S0_flow_uniaxial": 0.5756110257582329,
+    "S0_flow_equibiaxial": 0.1567042573030682,
+    "S0_flow_pure_shear": 0.11916042594410214,
+    "S0_flow_uniaxial": 0.16053933245804244,
     "S1_floor_equibiaxial": 0.12470236592546505,
     "S1_floor_pure_shear": 0.03998904886909871,
     "S1_floor_uniaxial": 0.03571770038816847,
-    "S1_flow_equibiaxial": 1.1362599733004983,
-    "S1_flow_pure_shear": 0.3569588889669018,
-    "S1_flow_uniaxial": 0.3022020094452238
+    "S1_flow_equibiaxial": 1.2975659630763068,
+    "S1_flow_pure_shear": 0.3868655710741641,
+    "S1_flow_uniaxial": 0.31049194591315404
    },
    "Isihara": {
-    "S0_flow_equibiaxial": 0.44096719836082815,
-    "S0_flow_pure_shear": 0.4141796751641831,
-    "S0_flow_uniaxial": 0.44902616575834636,
+    "S0_flow_equibiaxial": 0.16571499070651796,
+    "S0_flow_pure_shear": 0.11716413754305033,
+    "S0_flow_uniaxial": 0.1460215080186934,
     "S1_floor_equibiaxial": 0.12118944888449916,
     "S1_floor_pure_shear": 0.0406184119883628,
     "S1_floor_uniaxial": 0.036021443614491916,
-    "S1_flow_equibiaxial": 0.8188391851355992,
-    "S1_flow_pure_shear": 0.5331248260932504,
-    "S1_flow_uniaxial": 0.43092153461635785
+    "S1_flow_equibiaxial": 0.8377035438601128,
+    "S1_flow_pure_shear": 0.5121744012147257,
+    "S1_flow_uniaxial": 0.4479977439601213
    },
    "Lopez-Pamies": {
-    "S0_flow_equibiaxial": 0.6928618539607283,
-    "S0_flow_pure_shear": 1.4486551756281103,
-    "S0_flow_uniaxial": 2.425305659862113,
+    "S0_flow_equibiaxial": 0.43224391861107875,
+    "S0_flow_pure_shear": 0.5520608737413785,
+    "S0_flow_uniaxial": 1.0806897868141583,
     "S1_floor_equibiaxial": 0.032776073874784636,
     "S1_floor_pure_shear": 0.027251111019471884,
     "S1_floor_uniaxial": 0.046062247746433034,
-    "S1_flow_equibiaxial": 1.1984214756158666,
-    "S1_flow_pure_shear": 1.197967935523348,
-    "S1_flow_uniaxial": 1.739848433105798
+    "S1_flow_equibiaxial": 1.2056413317251202,
+    "S1_flow_pure_shear": 1.305744432172922,
+    "S1_flow_uniaxial": 1.8111114596154256
    },
    "Mooney-Rivlin": {
-    "S0_flow_equibiaxial": 0.534148595480412,
-    "S0_flow_pure_shear": 0.3939300698878343,
-    "S0_flow_uniaxial": 0.39829440119572385,
+    "S0_flow_equibiaxial": 0.18123967440981795,
+    "S0_flow_pure_shear": 0.12399542479161371,
+    "S0_flow_uniaxial": 0.15614622119037405,
     "S1_floor_equibiaxial": 0.12082512837610804,
     "S1_floor_pure_shear": 0.040648879083682324,
     "S1_floor_uniaxial": 0.036034717080243216,
-    "S1_flow_equibiaxial": 0.8171521901858882,
-    "S1_flow_pure_shear": 0.5500684080128107,
-    "S1_flow_uniaxial": 0.48233672149894397
+    "S1_flow_equibiaxial": 0.8613769361667531,
+    "S1_flow_pure_shear": 0.5764957003080599,
+    "S1_flow_uniaxial": 0.5236793460806678
    },
    "Neo-Hookean": {
-    "S0_flow_equibiaxial": 0.21425058346256182,
-    "S0_flow_pure_shear": 0.5752344637559375,
-    "S0_flow_uniaxial": 0.7172611183596566,
+    "S0_flow_equibiaxial": 0.3239436227868744,
+    "S0_flow_pure_shear": 0.16711130396622192,
+    "S0_flow_uniaxial": 0.2324992331090729,
     "S1_floor_equibiaxial": 0.12564583772466734,
     "S1_floor_pure_shear": 0.0403603055989246,
     "S1_floor_uniaxial": 0.035883466671372724,
-    "S1_flow_equibiaxial": 1.1930707959633593,
-    "S1_flow_pure_shear": 0.5925190665001432,
-    "S1_flow_uniaxial": 0.45497404329936736
+    "S1_flow_equibiaxial": 1.2931560420967574,
+    "S1_flow_pure_shear": 0.5836362969865847,
+    "S1_flow_uniaxial": 0.4725868642475756
    },
    "Pucci-Saccomandi": {
-    "S0_flow_equibiaxial": 0.5063282134502739,
-    "S0_flow_pure_shear": 0.4371189097579154,
-    "S0_flow_uniaxial": 0.4577204696407498,
+    "S0_flow_equibiaxial": 0.19321080379075017,
+    "S0_flow_pure_shear": 0.2085658737003037,
+    "S0_flow_uniaxial": 0.34115471013888576,
     "S1_floor_equibiaxial": 0.1294559742581402,
     "S1_floor_pure_shear": 0.045433164947173046,
     "S1_floor_uniaxial": 0.041426950480187574,
-    "S1_flow_equibiaxial": 0.6612114430474836,
-    "S1_flow_pure_shear": 0.8346114446740192,
-    "S1_flow_uniaxial": 0.6013930523227303
+    "S1_flow_equibiaxial": 0.6721141506318488,
+    "S1_flow_pure_shear": 0.8400098500896005,
+    "S1_flow_uniaxial": 0.5817742669821617
    },
    "Yeoh": {
-    "S0_flow_equibiaxial": 0.6903757737760239,
-    "S0_flow_pure_shear": 0.5894876470573938,
-    "S0_flow_uniaxial": 0.5977597882429098,
+    "S0_flow_equibiaxial": 0.18638810470003336,
+    "S0_flow_pure_shear": 0.13503814335189762,
+    "S0_flow_uniaxial": 0.21360446911128533,
     "S1_floor_equibiaxial": 0.1283726318372272,
     "S1_floor_pure_shear": 0.04403098811498862,
     "S1_floor_uniaxial": 0.03846157165312637,
-    "S1_flow_equibiaxial": 0.8047586691874642,
-    "S1_flow_pure_shear": 0.7845109664575469,
-    "S1_flow_uniaxial": 0.6217687664223701
+    "S1_flow_equibiaxial": 0.8016185705878496,
+    "S1_flow_pure_shear": 0.7133513717764233,
+    "S1_flow_uniaxial": 0.5788026253361953
    }
   }
  },
@@ -515,12 +515,12 @@
   ]
  },
  "WIDTH90_CAL_S1": {
-  "shown": "2.4/2.2/2.9",
+  "shown": "2.2/2.4/2.9",
   "source": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/conformal.csv .conformal_width_pct",
   "value": [
-   2.447196190206363,
-   2.199635888855543,
-   2.930040888631945
+   2.209510907533396,
+   2.4114215975844666,
+   2.9493096808960857
   ]
  },
  "_meta": {
@@ -528,7 +528,7 @@
    "--harness",
    "/raid/ws2414/experiments/argon_flowmatching/harness_G3",
    "--checkpoint",
-   "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027/checkpoint_selected.pt",
+   "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_ft3600/checkpoint_selected.pt",
    "--db",
    "/raid/ws2414/experiments/20260927_graded/data/G3/db",
    "--pools",
@@ -538,11 +538,11 @@
    "--treloar-floor",
    "/raid/ws2414/experiments/20260927_final/figtab/floors/floors_treloar_points_G3.json:grids.G3.mesh_log__grid_bs",
    "--out-dir",
-   "/raid/ws2414/experiments/argon_flowmatching/figtab_out/tables"
+   "/raid/ws2414/experiments/argon_flowmatching/figtab_out_ft3600/tables"
   ],
   "canonical": {
-   "checkpoint": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027/checkpoint_selected.pt",
-   "checkpoint_label": "ArgonV2",
+   "checkpoint": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_ft3600/checkpoint_selected.pt",
+   "checkpoint_label": "ArgonV2FT",
    "grid": {
     "mask_sha256": "b45ccd59b71c17b4e369f76f060bbe404acd4cba6ed1a786e16c8e57a0dbcacd",
     "n_admissible": 3631,
@@ -569,7 +569,7 @@
    "grid_name": "G3",
    "harness": "/raid/ws2414/experiments/argon_flowmatching/harness_G3"
   },
-  "generated_utc": "2026-10-28T15:14:26Z",
+  "generated_utc": "2026-10-30T08:26:11Z",
   "outputs": [
    "tab_headline_treloar.tex",
    "tab_per_family.tex",
@@ -623,8 +623,8 @@
     "sha256": "e04ccb479727703ce892c567f33257558d62acacebdb821c74b8e08b2fe17b10"
    },
    "F2": {
-    "path": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027/checkpoint_selected.pt",
-    "sha256": "2336e6dd08124861b1a34b66507f89cc9c59ea85ba0927e90541130095c03ed2"
+    "path": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_ft3600/checkpoint_selected.pt",
+    "sha256": "c0ea384b70ff91b5cd0a928a714dd529f21a1f107378f13e5fe99fa760e65e48"
    },
    "F20": {
     "path": "/raid/ws2414/experiments/argon_flowmatching/repo_sync/flow_hyperelastic_v2/experiments/20260925_fixes_and_retraining/training/C5_fullogden_s2026/run_manifest.json",
@@ -647,8 +647,8 @@
     "sha256": "663cfa9aee6845cdd279857fc5524ed717701615982576aa16025b4e30802296"
    },
    "F25": {
-    "path": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027/run_manifest.json",
-    "sha256": "a8815032ebf7b102ae7dd0ab36dca3e8e54bc45f82e8e0ae44848c4df9c95824"
+    "path": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_ft3600/run_manifest.json",
+    "sha256": "09a53f7060f7c657e25d45af3c6c49419bed0d31a5122dbe4770d0f513289a8b"
    },
    "F26": {
     "path": "/raid/ws2414/experiments/20260925_step12/rescore/grid_bs/A/manifest.json",
@@ -676,27 +676,28 @@
    },
    "F5": {
     "path": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/aggregate.csv",
-    "sha256": "b1210b5f863d70d22b576fe69dc180d50ef856ea7648e406007259df5d6c950e"
+    "sha256": "55e415591e095672500c69cba9e6c201bd056b2b2eebda6d5653a739a1099642"
    },
    "F6": {
     "path": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/conformal.csv",
-    "sha256": "a456966581f9ed265a5dec16516bc0ee98a2f65bf73aefcc16bb8188afc5cdae"
+    "sha256": "a8450c1b9f21d068bd3515cf1726afe139c78e8560b999cebb6099e17c392d94"
    },
    "F7": {
     "path": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/per_case.csv",
-    "sha256": "aef07cbfa8af4cf496e8cca4c845d8bba15f38288f230b2f668957d411e186fc"
+    "sha256": "48a3e450b654b2b9fa385b547c0ce8be0a059678cec7e02d7a6808e260e83381"
    },
    "F8": {
     "path": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/manifest.json",
-    "sha256": "c50f3ee34e9c9741433e2c719af38e2c9fd9b5ea24a778b6efee42f945379936"
+    "sha256": "0d8a3fdcd63aefdd2763cb77b0df9e5bd64ceb5354b80018a14ed0682dda9099"
    },
    "F9": {
     "path": "/raid/ws2414/experiments/argon_flowmatching/harness_G3/effects.csv",
-    "sha256": "25c094f2bc7ee47905ae01e359608df1a609f610acbdcf89bf3853dbc37c3c46"
+    "sha256": "38c624f4d73e309bfc3c7a92df953e2b3fc601ed104346e0094eebb237218ea5"
    }
   },
   "warnings": [
-   "no --pairs given: table (d) skipped"
+   "no --pairs given: table (d) skipped",
+   "row canonical is described as from scratch but resumes from /raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_cont3000/checkpoint_last.pt"
   ]
  }
 }

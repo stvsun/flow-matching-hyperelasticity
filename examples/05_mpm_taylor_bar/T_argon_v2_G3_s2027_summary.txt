@@ -1,20 +1,20 @@
-== T_argon_v2_G3_s2027: n=20 small-strain {'ok': 20}
-   peak |sigma|                         3.741 +/- 0.0035 MPa (CV 0.094 %)
-   peak sigma1-sigma3 (per particle)    2.787 +/- 0.017 MPa (CV 0.63 %)
-   d_max = -min y_p (over t, p)         -35.29 +/- 0.14 um (CV 0.4 %)
-   mean-velocity ratio end/first log    0.692 +/- 0.0013  (CV 0.19 %)
-   centre-of-mass velocity ratio        0.6729 +/- 0.0013  (CV 0.19 %)
-   J_min                                0.6604 +/- 0.00021  (CV 0.032 %)
-   energy residual                      0.003213 +/- 1.2e-05  (CV 0.38 %)
-   peak wall force, full bar            18.49 +/- 0.1 N (CV 0.55 %)
-   peak centre-of-mass deceleration     1.412 +/- 0.0078 1e5 m/s^2 (CV 0.55 %)
-   wall impulse, full bar               1.285 +/- 0.0051 mN s (CV 0.4 %)
-   G/mu0 at 1e-3                        1.003 +/- 2.7e-16  (CV 2.7e-14 %)
+== T_argon_v2_G3_s2027_ft3600: n=20 small-strain {'ok': 20}
+   peak |sigma|                         3.74 +/- 0.0026 MPa (CV 0.069 %)
+   peak sigma1-sigma3 (per particle)    2.795 +/- 0.014 MPa (CV 0.52 %)
+   d_max = -min y_p (over t, p)         -35.24 +/- 0.089 um (CV 0.25 %)
+   mean-velocity ratio end/first log    0.6923 +/- 0.00083  (CV 0.12 %)
+   centre-of-mass velocity ratio        0.6732 +/- 0.00081  (CV 0.12 %)
+   J_min                                0.6603 +/- 0.00016  (CV 0.024 %)
+   energy residual                      0.003206 +/- 1.1e-05  (CV 0.34 %)
+   peak wall force, full bar            18.44 +/- 0.064 N (CV 0.35 %)
+   peak centre-of-mass deceleration     1.408 +/- 0.0049 1e5 m/s^2 (CV 0.35 %)
+   wall impulse, full bar               1.284 +/- 0.0032 mN s (CV 0.25 %)
+   G/mu0 at 1e-3                        1.003 +/- 2.3e-16  (CV 2.3e-14 %)
    out-of-hull fraction                 0 +/- 0  (CV 0 %)
-   vs nh_analytic: peak_sig_Pa -0.11 %, peak_sig_diff_Pa +5.47 %, d_max_um +0.87 %, v_ratio -0.37 %, J_min -0.19 %, energy_residual_max -8.42 %, peak_F_full_N -0.36 %, peak_decel_cm_mps2 -0.36 %; max |rel| 5.47 %
-   vs nh_mesh: peak_sig_Pa -0.13 %, peak_sig_diff_Pa +5.48 %, d_max_um +0.94 %, v_ratio -0.35 %, J_min -0.19 %, energy_residual_max -5.52 %, peak_F_full_N -0.43 %, peak_decel_cm_mps2 -0.43 %; max |rel| 5.48 %
-   [mean] peak |sig| 3.741 MPa, sig1-sig3 2.787 MPa, d_max -35.29 um, v-ratio 0.692, F_full 18.49 N, a_cm 1.412e+05 m/s2
+   vs nh_analytic: peak_sig_Pa -0.12 %, peak_sig_diff_Pa +5.77 %, d_max_um +1.02 %, v_ratio -0.33 %, J_min -0.21 %, energy_residual_max -8.63 %, peak_F_full_N -0.58 %, peak_decel_cm_mps2 -0.58 %; max |rel| 5.77 %
+   vs nh_mesh: peak_sig_Pa -0.14 %, peak_sig_diff_Pa +5.78 %, d_max_um +1.10 %, v_ratio -0.30 %, J_min -0.21 %, energy_residual_max -5.74 %, peak_F_full_N -0.66 %, peak_decel_cm_mps2 -0.66 %; max |rel| 5.78 %
+   [mean] peak |sig| 3.74 MPa, sig1-sig3 2.795 MPa, d_max -35.24 um, v-ratio 0.6923, F_full 18.44 N, a_cm 1.408e+05 m/s2
    [ref nh_analytic] peak |sig| 3.745 MPa, F_full 18.55 N
    [ref nh_mesh] peak |sig| 3.746 MPa, F_full 18.57 N
-tokens: {"TB_SIG": "3.741 \\pm 0.004", "TB_SIGDIFF": "2.787 \\pm 0.017", "TB_DMAX": "-35.29 \\pm 0.14", "TB_VRATIO": "0.6920 \\pm 0.0013", "TB_JMIN": "0.6604", "TB_ERES": "0.00321", "TB_F": "18.49 \\pm 0.10", "TB_DECEL": "1.412 \\pm 0.008", "TB_VCM": "0.6729 \\pm 0.0013", "TB_FRONT": null, "TB_SPREAD": "0.1--0.6\\,\\%", "TB_NH_DIFF": "5.5\\,\\%"}
-wrote /raid/ws2414/experiments/argon_flowmatching/taylor/mpm/T_argon_v2_G3_s2027_summary.json
+tokens: {"TB_SIG": "3.740 \\pm 0.003", "TB_SIGDIFF": "2.795 \\pm 0.014", "TB_DMAX": "-35.24 \\pm 0.09", "TB_VRATIO": "0.6923 \\pm 0.0008", "TB_JMIN": "0.6603", "TB_ERES": "0.00321", "TB_F": "18.44 \\pm 0.06", "TB_DECEL": "1.408 \\pm 0.005", "TB_VCM": "0.6732 \\pm 0.0008", "TB_FRONT": null, "TB_SPREAD": "0.1--0.5\\,\\%", "TB_NH_DIFF": "5.8\\,\\%"}
+wrote /raid/ws2414/experiments/argon_flowmatching/taylor_ft3600/mpm/T_argon_v2_G3_s2027_ft3600_summary.json

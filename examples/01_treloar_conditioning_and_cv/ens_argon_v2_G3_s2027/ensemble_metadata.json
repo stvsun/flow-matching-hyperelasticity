@@ -1,10 +1,10 @@
 {
-  "checkpoint_sha256": "2336e6dd08124861b1a34b66507f89cc9c59ea85ba0927e90541130095c03ed2",
+  "checkpoint_sha256": "c0ea384b70ff91b5cd0a928a714dd529f21a1f107378f13e5fe99fa760e65e48",
   "db_sha256": "22af1d2062c46e406918e27be90cbcbf29dc7255861585c10593df3760e3a534",
   "git_commit": null,
   "git_dirty": null,
   "hostname": "EULER-Civil",
-  "created_utc": "2026-10-28T14:34:34+00:00",
+  "created_utc": "2026-10-30T08:21:19+00:00",
   "filter_stats": {
     "total": 20,
     "accepted": 20,
@@ -28,8 +28,8 @@
       ]
     },
     "reference_error": {
-      "mean_abs": 0.0009612776673748157,
-      "max_abs": 0.0026862274389714003
+      "mean_abs": 0.0010177604272030294,
+      "max_abs": 0.002787207253277302
     },
     "representation": "principal_stretch",
     "mode": "physical",
@@ -175,7 +175,7 @@
       ]
     }
   },
-  "checkpoint": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027/checkpoint_selected.pt",
+  "checkpoint": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_ft3600/checkpoint_selected.pt",
   "db_path": "/raid/ws2414/experiments/20260927_graded/data/G3/db/hyperelastic_db.npz",
   "pipeline": {
     "smooth_sigma": 0.0,
@@ -193,7 +193,7 @@
     ],
     "s3_symmetrize": true,
     "s3_mode": "strict",
-    "s3_symmetrize_source": "--s3_symmetrize",
+    "s3_symmetrize_source": "default",
     "corrector": false,
     "corrector_backend": "none",
     "corrector_coords": null,
@@ -209,11 +209,11 @@
     "seed": 2026
   },
   "cli_args": {
-    "checkpoint": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027/checkpoint_selected.pt",
+    "checkpoint": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_ft3600/checkpoint_selected.pt",
     "db_path": "/raid/ws2414/experiments/20260927_graded/data/G3/db/hyperelastic_db.npz",
     "n_samples": 20,
     "n_steps": 50,
-    "output_dir": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027",
+    "output_dir": "/raid/ws2414/experiments/argon_flowmatching/mpm/ens_argon_v2_G3_s2027_ft3600",
     "device": "cuda",
     "seed": 2026,
     "treloar_data": "primary",
@@ -253,7 +253,7 @@
     "mask_initial_noise": true,
     "corrector_convention": "path"
   },
-  "gauge_W11_mean": -0.0006695396150462329,
-  "gauge_W11_std": 0.000973979476839304,
+  "gauge_W11_mean": -0.0009289388544857502,
+  "gauge_W11_std": 0.0007597070070914924,
   "non_finite_in_mask": 0
 }

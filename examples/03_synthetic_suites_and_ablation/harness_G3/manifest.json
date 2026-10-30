@@ -3027,6 +3027,40 @@
       },
       "path": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027/checkpoint_selected.pt",
       "sha256": "2336e6dd08124861b1a34b66507f89cc9c59ea85ba0927e90541130095c03ed2"
+    },
+    "ArgonV2Cont": {
+      "bytes": 185067178,
+      "grid": {
+        "checkpoint_signature": "49477989276e2c865f398b47f25f222a571e799884bde8cc8580810d40513fb8",
+        "compared": [
+          "signature",
+          "representation",
+          "shape",
+          "n_admissible"
+        ],
+        "db_signature": "49477989276e2c865f398b47f25f222a571e799884bde8cc8580810d40513fb8",
+        "source": "recorded",
+        "status": "signature"
+      },
+      "path": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_cont3000/checkpoint_selected.pt",
+      "sha256": "a8a2e12d0f11b9544a288bc00ffa54fc338dea7580efc84e4fe8e1c8a7efe4f6"
+    },
+    "ArgonV2FT": {
+      "bytes": 185067242,
+      "grid": {
+        "checkpoint_signature": "49477989276e2c865f398b47f25f222a571e799884bde8cc8580810d40513fb8",
+        "compared": [
+          "signature",
+          "representation",
+          "shape",
+          "n_admissible"
+        ],
+        "db_signature": "49477989276e2c865f398b47f25f222a571e799884bde8cc8580810d40513fb8",
+        "source": "recorded",
+        "status": "signature"
+      },
+      "path": "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_ft3600/checkpoint_selected.pt",
+      "sha256": "c0ea384b70ff91b5cd0a928a714dd529f21a1f107378f13e5fe99fa760e65e48"
     }
   },
   "code": {
@@ -3058,7 +3092,7 @@
     "curate_treloar_principal_db.py": "7e4ddffc31c0040a220a929a5af4ad63571a2f235443d0ec8937444389797c9a",
     "stress_paths.py": "671927527d8ce1b67f88930463b92784ad3fb90c53e81235a6aceb2ef763c36a"
   },
-  "created_utc": "2026-10-28T15:05:53Z",
+  "created_utc": "2026-10-30T08:15:05Z",
   "db_path": "/raid/ws2414/experiments/20260927_graded/data/G3/db/hyperelastic_db.npz",
   "db_sha256": "22af1d2062c46e406918e27be90cbcbf29dc7255861585c10593df3760e3a534",
   "deconv_lambda_by_checkpoint": {},
@@ -4139,6 +4173,2206 @@
         0,
         1
       ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T04:56:58Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "0",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T045659251556Z_generate_shard0of4_pid1637689.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "dd3f7ba764cd7c087e5153a546e84efc4ec69126daa215dc563197817a565365",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        0,
+        4
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T04:56:58Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "4",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T045659264794Z_generate_shard3of4_pid1637692.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "dd3f7ba764cd7c087e5153a546e84efc4ec69126daa215dc563197817a565365",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        3,
+        4
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T04:56:58Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "1",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T045659273497Z_generate_shard1of4_pid1637690.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "dd3f7ba764cd7c087e5153a546e84efc4ec69126daa215dc563197817a565365",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        1,
+        4
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T04:56:58Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "2",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T045659285244Z_generate_shard2of4_pid1637691.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "dd3f7ba764cd7c087e5153a546e84efc4ec69126daa215dc563197817a565365",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        2,
+        4
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:19:49Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "0",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T051949768269Z_generate_shard0of3_pid1651895.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        0,
+        3
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:19:49Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "1",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T051949778907Z_generate_shard1of3_pid1651896.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        1,
+        3
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:19:49Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "2",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T051949795970Z_generate_shard2of3_pid1651897.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052227956676Z_post_shard1of16_pid1654291.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        1,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052227988029Z_post_shard4of16_pid1654294.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        4,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052227999036Z_post_shard14of16_pid1654304.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        14,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228007157Z_post_shard8of16_pid1654298.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        8,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228009352Z_post_shard10of16_pid1654300.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        10,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228012512Z_post_shard5of16_pid1654295.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        5,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228023895Z_post_shard9of16_pid1654299.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        9,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228024441Z_post_shard13of16_pid1654303.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        13,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228027345Z_post_shard2of16_pid1654292.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        2,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228039353Z_post_shard15of16_pid1654305.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        15,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228058938Z_post_shard3of16_pid1654293.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        3,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228067734Z_post_shard0of16_pid1654290.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        0,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228085733Z_post_shard12of16_pid1654302.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        12,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228091861Z_post_shard7of16_pid1654297.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        7,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228099423Z_post_shard6of16_pid1654296.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        6,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:27Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052228100072Z_post_shard11of16_pid1654301.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        11,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T05:22:47Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": null,
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T052247593728Z_report_pid1654810.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "a6e5e665de252d2bac3fcac7478222dacc14fa85615c9cdc5aafe522bee41b8d",
+      "phases": [
+        "report"
+      ],
+      "shard": [
+        0,
+        1
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:07:30Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "1",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T080731114801Z_generate_shard1of3_pid1763718.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        1,
+        3
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:07:30Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "2",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T080731116399Z_generate_shard2of3_pid1763719.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:07:30Z",
+      "device": "cuda",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "0",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T080731116727Z_generate_shard0of3_pid1763717.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "generate"
+      ],
+      "shard": [
+        0,
+        3
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447540274Z_post_shard0of16_pid1768571.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        0,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447551774Z_post_shard9of16_pid1768580.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        9,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447556734Z_post_shard11of16_pid1768582.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        11,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447571474Z_post_shard13of16_pid1768584.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        13,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447573542Z_post_shard5of16_pid1768576.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        5,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447577854Z_post_shard3of16_pid1768574.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        3,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447583043Z_post_shard1of16_pid1768572.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        1,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447590338Z_post_shard2of16_pid1768573.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        2,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447673545Z_post_shard8of16_pid1768579.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        8,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447687834Z_post_shard7of16_pid1768578.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        7,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447709023Z_post_shard15of16_pid1768586.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        15,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447717417Z_post_shard14of16_pid1768585.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        14,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447722839Z_post_shard12of16_pid1768583.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        12,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447723869Z_post_shard10of16_pid1768581.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        10,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447724733Z_post_shard6of16_pid1768577.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        6,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:14:47Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081447724859Z_post_shard4of16_pid1768575.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "f44dba12e7c70440c687b1d6c218d0358460bf74a59d5e3d34d090c7cf05f011",
+      "phases": [
+        "post"
+      ],
+      "shard": [
+        4,
+        16
+      ]
+    },
+    {
+      "code": {
+        "admissibility.py": "7da303cbd349305461d8d0b3d715c9e2a8a790db00cf1e4d5010bfbe4e4c7b82",
+        "analyze_experiment_v2.py": "3911d760ce8940c7f5066848eaed2b597a1e328c0fddf77ed931ff1ebfeb962c",
+        "comparison_data.py": "d65bbb78979ea57409d65bbf22c15b4cf8a6ab8f16a9a024511bf59aea317858",
+        "experiment_compare.py": "3d341d57772213729948cd02cb027d5a0a0bf49c0cda923fd548c5cd925a4ff9",
+        "experiment_v2.py": "1c33f05f6161176bba3835bbf2763aef2a68ce501035cb256d917b0ddebce94c",
+        "experimental_data.py": "5b42a41bc5822c5c5952ec6c311feac60d91d8b7f013547bbc37f13319c28065",
+        "flow_matching.py": "f8d64fa963f890b3077a16b6a3dd758aa408c470edf598f768c0f5834dc70e48",
+        "flow_unet.py": "98b5b09e29b2f1efa1d8cd00ef26d561495aea9a0f7e7377dca0093dfcba9917",
+        "flow_utils.py": "904d4cbdaed0147e76a2b6df1a74fbdb98178af63a560de32bad8a8053a6bd58",
+        "generate_flow.py": "533ebe11dbbc7589c97f01b2ab90336504417bb86d86f3324f379acd9e38d6ce",
+        "generate_rubber_ensemble.py": "e17778137988e93b2bf667d975069a929f62dec2b6fa8ff91e7a9e92ca70aaa4",
+        "grid_coords.py": "2edc72c80a474f2167f220abb69d5c6198d500871c9edcd03e361d1a5d271179",
+        "grid_identity.py": "ad47fc84134f7ef0dcd3c75b02dbf0417d17687dcabca0238fbd5ee701046dea",
+        "grid_triangulation.py": "b7b90e235ce54c901424ce390eadb83fff406e106ca31490e4f0237885e717d4",
+        "inference_corrector.py": "6db5f791856bff192ea07d7ab552e74c082ff8f0b650cfa9bf677f2aadc41fd1",
+        "mesh_output.py": "492ece8aa4da258203eaab634b51d9847fa7179c802e8b67d0bf264780c2a656",
+        "mesh_stress_operator.py": "efa87183331b3fb9b8b568f598e8769c666a10a08c95b6c8bdee811cdf65b13d",
+        "rebuild_comparison_pool.py": "e97311a3c7380da5aad8cb7a68a3832222810f9d2368902ce721fb0f2374cb04",
+        "stress_formulas.py": "9992e6871f07e2705d5755d7d2cb540c95abd67650532a6781bd2f08f9960679",
+        "stress_obs.py": "c9b841e1e7396bd8913c1da029a8d7444e3aadb7a82df82890a828b61ba2ea26",
+        "treloar_cv.py": "e98308c4feff0e8cd6846e204d3c5ed334d289e0688d1d5872fca7a384e51252",
+        "treloar_data.py": "86815de5c936f3e18550623f2c6d1852e1abe0646615800c415fd93f905079ee"
+      },
+      "created_utc": "2026-10-30T08:15:05Z",
+      "device": "cpu",
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "cuda": "12.1",
+        "host": "EULER-Civil",
+        "numpy": "1.24.4",
+        "python": "3.8.10",
+        "scipy": "1.10.1",
+        "torch": "2.4.1+cu121"
+      },
+      "file": "20261030T081505969074Z_report_pid1768759.json",
+      "git": {
+        "commit": null,
+        "dirty_files": null
+      },
+      "options_signature": "3aac2474702eb89f9b53098c6340546796c5548a0142d9b581bb47b8dbe42d6f",
+      "phases": [
+        "report"
+      ],
+      "shard": [
+        0,
+        1
+      ]
     }
   ],
   "metric_version": 1,
@@ -4154,6 +6388,14 @@
       [
         "ArgonV2",
         "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027/checkpoint_selected.pt"
+      ],
+      [
+        "ArgonV2Cont",
+        "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_cont3000/checkpoint_selected.pt"
+      ],
+      [
+        "ArgonV2FT",
+        "/raid/ws2414/experiments/argon_flowmatching/checkpoints/argon_v2_G3_s2027_ft3600/checkpoint_selected.pt"
       ]
     ],
     "correctors": [
@@ -4243,7 +6485,7 @@
     ],
     "treloar_subset": "grid"
   },
-  "options_signature": "acaafe73303caf1bd26a19cac9912bd0e958133bb79c1b5f59ba9948cdc9ab5d",
+  "options_signature": "3aac2474702eb89f9b53098c6340546796c5548a0142d9b581bb47b8dbe42d6f",
   "phases": [
     "report"
   ],

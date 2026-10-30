@@ -1,12 +1,12 @@
-== canonical (/raid/ws2414/experiments/argon_flowmatching/sphere/canon_L0-3,/raid/ws2414/experiments/argon_flowmatching/sphere/canon_L4)
+== canonical (/raid/ws2414/experiments/argon_flowmatching/sphere_ft3600/canon_L0-3,/raid/ws2414/experiments/argon_flowmatching/sphere_ft3600/canon_L4)
   lvl  s      N   N_zone     dt   steps  wall(min)  F(N) [src]            sig_yy  sig_yy_ax  |sig|max  s1-s3(p)  hit    speedup
-    0  1    925      406 1e-07   6500       0.9  23.42 [momentum]  2.62  1.77  3.24  1.44  0.9893  1.5
-    1  2   3767     3248 1e-07   6500       1.7  23.98 [momentum]  2.87  1.82  3.24  1.54  0.9870  2.1
-    2  3  11481    10962 1e-07   6500       4.2  24.01 [momentum]  3.11  1.83  3.17  1.66  0.9865  2.3
-    3  4  26503    25984 1e-07   6500       9.0  24.03 [momentum]  3.22  1.83  3.25  1.73  0.9864  2.3
-    4  5  51269    50750 1e-07   6500      17.2  24.04 [momentum]  3.28  1.83  3.31  1.78  0.9863  2.2
-  F changes (%) [2.4114401191082644, 0.12823562007228415, 0.0726796715842173, 0.012378782422876867], Aitken {'limit': 24.036016637543543, 'ratio': 0.17044352308242952, 'geometric': True, 'n': 5}
-  Hertz F (incompressible) 18.7266101436096, Tatara [28.0899152154144, 37.4532202872192], ratio 1.2835220284513564 (aitken_limit)
+    0  1    925      406 1e-07   6500       0.9  23.39 [momentum]  2.64  1.76  3.27  1.44  0.9893  1.5
+    1  2   3767     3248 1e-07   6500       1.7  23.95 [momentum]  2.86  1.82  3.26  1.55  0.9870  2.1
+    2  3  11481    10962 1e-07   6500       4.2  23.98 [momentum]  3.11  1.83  3.19  1.66  0.9865  2.3
+    3  4  26503    25984 1e-07   6500       9.0  24.00 [momentum]  3.22  1.83  3.24  1.73  0.9863  2.4
+    4  5  51269    50750 1e-07   6500      17.0  24.00 [momentum]  3.28  1.83  3.31  1.78  0.9863  2.2
+  F changes (%) [2.397749873630967, 0.12730469949299392, 0.073821103860505, 0.011413131942976723], Aitken {'limit': 24.003868457396777, 'ratio': 0.1547194046914371, 'geometric': True, 'n': 5}
+  Hertz F (incompressible) 18.7266101436096, Tatara [28.0899152154144, 37.4532202872192], ratio 1.2818053173167607 (aitken_limit)
 == nh_mesh (/raid/ws2414/experiments/20260927_final/gpu0/sphere_cpu/nh_L0-3)
   lvl  s      N   N_zone     dt   steps  wall(min)  F(N) [src]            sig_yy  sig_yy_ax  |sig|max  s1-s3(p)  hit    speedup
     0  1    925      406 1e-07   6500       1.7  23.41 [momentum]  2.53  1.85  3.03  1.42  0.9895  1.2
@@ -15,11 +15,11 @@
     3  4  26503    25984 1e-07   6500      39.4  24.03 [momentum]  3.23  1.86  3.26  1.72  0.9865  2.2
   F changes (%) [2.4590885286896067, 0.1268334403134188, 0.07037086407827155], Aitken {'limit': 24.052910865823584, 'ratio': 0.5555326552054877, 'geometric': True, 'n': 4}
   Hertz F (incompressible) 18.7266101436096, Tatara [28.0899152154144, 37.4532202872192], ratio 1.2844241793558973 (aitken_limit)
-wrote /raid/ws2414/experiments/argon_flowmatching/sphere/sphere_table.json and /raid/ws2414/experiments/argon_flowmatching/sphere/table11_rows.tex
+wrote /raid/ws2414/experiments/argon_flowmatching/sphere_ft3600/sphere_table.json and /raid/ws2414/experiments/argon_flowmatching/sphere_ft3600/table11_rows.tex
 'created' timestamp seems very low; regarding as unix timestamp
 'modified' timestamp seems very low; regarding as unix timestamp
 'created' timestamp seems very low; regarding as unix timestamp
 'modified' timestamp seems very low; regarding as unix timestamp
 'created' timestamp seems very low; regarding as unix timestamp
 'modified' timestamp seems very low; regarding as unix timestamp
-Saved /raid/ws2414/experiments/argon_flowmatching/sphere/sphere_refinement_convergence.{pdf,png} from /raid/ws2414/experiments/argon_flowmatching/sphere/sphere_table.json (run canonical, x = zone)
+Saved /raid/ws2414/experiments/argon_flowmatching/sphere_ft3600/sphere_refinement_convergence.{pdf,png} from /raid/ws2414/experiments/argon_flowmatching/sphere_ft3600/sphere_table.json (run canonical, x = zone)
