@@ -480,7 +480,7 @@ def export_ensemble_meshes(W_all, X1_2d, X2_2d, mask, mu0_MPa, output_dir, *,
                            mesh_coords="log_stretch", mesh_schema="v2",
                            write_mean=True, extra_meta=None, verbose=True,
                            reference_patch=None, reference_patch_radii=REFERENCE_PATCH_RADII,
-                           mesh_faces=None):
+                           mesh_faces=None, export_unstructured=False):
     """
     Write ``sample_XXX.npz`` for every member of the (N, H, W) ensemble
     ``W_all`` (physical units, MPa) and, with ``write_mean``, the posterior
@@ -555,6 +555,16 @@ def export_ensemble_meshes(W_all, X1_2d, X2_2d, mask, mu0_MPa, output_dir, *,
             continue
         saved.append(out_path)
 
+        if export_unstructured:
+            try:
+                from mesh_unstructured import UnstructuredConstitutiveMesh
+                u_mesh = UnstructuredConstitutiveMesh.load_npz(out_path)
+                u_path = os.path.join(output_dir, f"sample_{i:03d}_unstructured.npz")
+                u_mesh.save_npz(u_path, extra_meta=dict(common, kind="member", member_index=i))
+            except Exception as e:
+                if verbose:
+                    print(f"  Sample {i}: unstructured export failed ({e})")
+
     mean_path, mean_idx = None, []
     if write_mean:
         finite = np.array([np.all(np.isfinite(W[mask])) for W in W_all], dtype=bool)
@@ -568,6 +578,15 @@ def export_ensemble_meshes(W_all, X1_2d, X2_2d, mask, mu0_MPa, output_dir, *,
                                 n_members=len(mean_idx),
                                 excluded_nonfinite_members=[int(i) for i in np.flatnonzero(~finite)]),
                            reference_patch, reference_patch_radii, faces=faces)
+            if export_unstructured:
+                try:
+                    from mesh_unstructured import UnstructuredConstitutiveMesh
+                    u_mean_mesh = UnstructuredConstitutiveMesh.load_npz(mean_path)
+                    u_mean_path = os.path.join(output_dir, "sample_mean_unstructured.npz")
+                    u_mean_mesh.save_npz(u_mean_path, extra_meta=dict(common, kind="posterior_mean"))
+                except Exception as e:
+                    if verbose:
+                        print(f"  Posterior mean unstructured export failed ({e})")
             if verbose:
                 print(f"  Posterior mean of {len(mean_idx)} members -> {mean_path}")
         elif verbose:
@@ -716,6 +735,9 @@ def build_parser():
     p.add_argument("--mu0", type=float, default=None, help="Override the estimated shear modulus (MPa)")
     p.add_argument("--no-mask-initial-noise", dest="mask_initial_noise", action="store_false", default=True)
     p.add_argument("--corrector_convention", type=str, default="path", choices=["path", "principal_diff"])
+    p.add_argument("--export_unstructured", action="store_true", default=False,
+                   help="Also export each ensemble member and sample_mean as an "
+                        "unstructured simplicial mesh (.npz) precomputed for GPU queries.")
     return p
 
 
@@ -915,7 +937,8 @@ def main(argv=None):
         extra_meta=dict(provenance, pipeline=pipeline),
         reference_patch=args.reference_patch,
         reference_patch_radii=tuple(args.reference_patch_radii),
-        mesh_faces=args.mesh_faces)
+        mesh_faces=args.mesh_faces,
+        export_unstructured=args.export_unstructured)
     saved = export["members"]
 
     # Metadata

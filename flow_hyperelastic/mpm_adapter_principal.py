@@ -110,6 +110,21 @@ from typing import Optional
 
 from mesh_output import ConstitutiveMeshModel
 
+_EIGH_POOL = None
+
+
+def _get_eigh_pool():
+    global _EIGH_POOL
+    if _EIGH_POOL is None:
+        from concurrent.futures import ThreadPoolExecutor
+        try:
+            from threadpoolctl import threadpool_limits as _threadpool_limits
+            _threadpool_limits(limits=1, user_api="blas")
+        except Exception:
+            pass
+        _EIGH_POOL = ThreadPoolExecutor(max_workers=4)
+    return _EIGH_POOL
+
 
 K_DEFAULT = 150.0e9  # Pa
 ADAPTER_COORDS = ("stretch", "log_stretch")
@@ -214,46 +229,134 @@ class FlowGeneratedMPMModelPrincipal:
         # Provenance filled in by the MPM loader (units source, file, policy);
         # read by bvp_diagnostics.adapter_config.
         self.mesh_info = None
+        if hasattr(cmm, "_enable_mpm_fastpath"):
+            cmm._enable_mpm_fastpath()
 
-    def get_principal_stretches(self, F_batch: np.ndarray):
-        """Return (lambda_1, lambda_2, lambda_3) each (N,) ascending, plus
-        rotation tensor R (N, 3, 3) whose columns are the corresponding
-        eigenvectors of B = F F^T."""
+    @staticmethod
+    def _identity_mask(F_batch: np.ndarray):
+        return ((F_batch[:, 0, 0] == 1.0) & (F_batch[:, 1, 1] == 1.0) & (F_batch[:, 2, 2] == 1.0)
+                & (F_batch[:, 0, 1] == 0.0) & (F_batch[:, 0, 2] == 0.0) & (F_batch[:, 1, 0] == 0.0)
+                & (F_batch[:, 1, 2] == 0.0) & (F_batch[:, 2, 0] == 0.0) & (F_batch[:, 2, 1] == 0.0))
+
+    @staticmethod
+    def _stretches_active(F_batch: np.ndarray):
+        n = len(F_batch)
+        if F_batch.ndim == 3 and n >= 512:
+            dt = np.float32 if F_batch.dtype == np.float32 else np.float64
+            lambdas = np.empty((n, 3), dtype=dt)
+            eigvecs = np.empty((n, 3, 3), dtype=dt)
+            edges = (0, n // 4, (2 * n) // 4, (3 * n) // 4, n)
+
+            def _work(i):
+                s, e = edges[i], edges[i + 1]
+                Fc = F_batch[s:e]
+                Bc = np.einsum("nik,njk->nij", Fc, Fc)
+                wc, eigvecs[s:e] = np.linalg.eigh(Bc)
+                lambdas[s:e] = np.sqrt(np.maximum(wc, 1e-12))
+
+            pool = _get_eigh_pool()
+            f0 = pool.submit(_work, 0)
+            f1 = pool.submit(_work, 1)
+            f2 = pool.submit(_work, 2)
+            _work(3)
+            f0.result()
+            f1.result()
+            f2.result()
+            return lambdas, eigvecs
         B = np.einsum("nik,njk->nij", F_batch, F_batch)
         eigvals, eigvecs = np.linalg.eigh(B)  # ascending
         lambdas = np.sqrt(np.maximum(eigvals, 1e-12))
         return lambdas, eigvecs
 
+    def get_principal_stretches(self, F_batch: np.ndarray):
+        """Return (lambda_1, lambda_2, lambda_3) each (N,) ascending, plus
+        rotation tensor R (N, 3, 3) whose columns are the corresponding
+        eigenvectors of B = F F^T."""
+        if F_batch.ndim == 3 and len(F_batch) >= 16:
+            is_id = self._identity_mask(F_batch)
+            if is_id.all():
+                dt = np.float32 if F_batch.dtype == np.float32 else np.float64
+                N = len(F_batch)
+                return np.ones((N, 3), dtype=dt), np.broadcast_to(np.eye(3, dtype=dt), (N, 3, 3)).copy()
+            if is_id.any():
+                dt = np.float32 if F_batch.dtype == np.float32 else np.float64
+                N = len(F_batch)
+                act = ~is_id
+                lam_act, v_act = self._stretches_active(F_batch[act])
+                lambdas = np.ones((N, 3), dtype=dt)
+                eigvecs = np.broadcast_to(np.eye(3, dtype=dt), (N, 3, 3)).copy()
+                lambdas[act] = lam_act
+                eigvecs[act] = v_act
+                return lambdas, eigvecs
+        return self._stretches_active(F_batch)
+
     def _query(self, F_batch: np.ndarray):
         """J, effective stretches (ascending), eigenvectors, and the
         dimensional reduced derivatives (dW/dl1, dW/dl3) at (l_max, l_min)."""
-        J = np.linalg.det(F_batch)
-        lambdas, eigvecs = self.get_principal_stretches(F_batch)
+        if F_batch.ndim == 3 and len(F_batch) >= 16:
+            is_id = self._identity_mask(F_batch)
+            if is_id.all():
+                dt = np.float32 if F_batch.dtype == np.float32 else np.float64
+                N = len(F_batch)
+                J = np.ones(N, dtype=dt)
+                lambdas = np.ones((N, 3), dtype=dt)
+                eigvecs = np.broadcast_to(np.eye(3, dtype=dt), (N, 3, 3)).copy()
+            elif is_id.any():
+                dt = np.float32 if F_batch.dtype == np.float32 else np.float64
+                N = len(F_batch)
+                act = ~is_id
+                F_act = F_batch[act]
+                J = np.ones(N, dtype=dt)
+                J[act] = np.linalg.det(F_act)
+                lam_act, v_act = self._stretches_active(F_act)
+                lambdas = np.ones((N, 3), dtype=dt)
+                eigvecs = np.broadcast_to(np.eye(3, dtype=dt), (N, 3, 3)).copy()
+                lambdas[act] = lam_act
+                eigvecs[act] = v_act
+            else:
+                J = np.linalg.det(F_batch)
+                lambdas, eigvecs = self._stretches_active(F_batch)
+        else:
+            J = np.linalg.det(F_batch)
+            lambdas, eigvecs = self._stretches_active(F_batch)
         if self.isochoric:
             check_positive_jacobian(J, type(self).__name__)
             lambdas = lambdas * (J ** (-1.0 / 3.0))[:, None]
+        need_W = not getattr(self, "_skip_W", False)
+        use_fast = getattr(self.cmm, "_tri_bary", None) is not None
         if self.coords == "log_stretch":
             l1, l3 = lambdas[:, 2], lambdas[:, 0]
-            W, dW_de1, dW_de3 = self.cmm.query(np.log(l1), np.log(l3))
+            W, dW_de1, dW_de3 = (
+                self.cmm.query(np.log(l1), np.log(l3), need_W=need_W)
+                if use_fast else self.cmm.query(np.log(l1), np.log(l3))
+            )
             # dW/dlambda = dW/d(ln lambda) / lambda
             return J, lambdas, eigvecs, W * self.mu0, dW_de1 / l1 * self.mu0, dW_de3 / l3 * self.mu0
-        W, dW_dl1, dW_dl3 = self.cmm.query(lambdas[:, 2], lambdas[:, 0])
+        W, dW_dl1, dW_dl3 = (
+            self.cmm.query(lambdas[:, 2], lambdas[:, 0], need_W=need_W)
+            if use_fast else self.cmm.query(lambdas[:, 2], lambdas[:, 0])
+        )
         return J, lambdas, eigvecs, W * self.mu0, dW_dl1 * self.mu0, dW_dl3 * self.mu0
 
-    def _reduced_terms(self, l_a, l_c, J):
+    def _reduced_terms(self, l_a, l_c, J, cache_key=None, mask=None, full_n=None):
         """(t_a, t_c) = (l_a dW/dl_a, l_c dW/dl_c) mu0 (/ J when isochoric)
         from the mesh at the (isochoric) stretches (l_a, l_c), with the same
         arithmetic as cauchy_stress_batch: the principal stress differences
         s_a - s_b and s_c - s_b of the reduced form, b the implicit third
         direction. Uses query_aux (no simplex cache, no hull counters) when
         the mesh model has it."""
-        q = getattr(self.cmm, "query_aux", None) or self.cmm.query
-        if self.coords == "log_stretch":
-            _, dW_de_a, dW_de_c = q(np.log(l_a), np.log(l_c))
-            dW_a, dW_c = dW_de_a / l_a * self.mu0, dW_de_c / l_c * self.mu0
+        q_aux = getattr(self.cmm, "query_aux", None)
+        q = q_aux or self.cmm.query
+        qa = np.log(l_a) if self.coords == "log_stretch" else l_a
+        qc = np.log(l_c) if self.coords == "log_stretch" else l_c
+        if q_aux is not None and cache_key is not None and getattr(self.cmm, "_tri_bary", None) is not None:
+            _, dW_raw_a, dW_raw_c = q(qa, qc, need_W=False, cache_key=cache_key, mask=mask, full_n=full_n)
         else:
-            _, dW_a, dW_c = q(l_a, l_c)
-            dW_a, dW_c = dW_a * self.mu0, dW_c * self.mu0
+            _, dW_raw_a, dW_raw_c = q(qa, qc)
+        if self.coords == "log_stretch":
+            dW_a, dW_c = dW_raw_a / l_a * self.mu0, dW_raw_c / l_c * self.mu0
+        else:
+            dW_a, dW_c = dW_raw_a * self.mu0, dW_raw_c * self.mu0
         t_a, t_c = l_a * dW_a, l_c * dW_c
         if self.isochoric:
             t_a, t_c = t_a / J, t_c / J
@@ -292,22 +395,28 @@ class FlowGeneratedMPMModelPrincipal:
         w_hm = self._pair_weight(l_max, l_mid, tol)
         w_ml = self._pair_weight(l_mid, l_min, tol)
         w_hl = self._pair_weight(l_max, l_min, tol)
+        triple = (w_hm == 1.0) & (w_ml == 1.0) & (w_hl == 1.0)
+        if np.all(triple):
+            m = (d_max + d_mid + d_min) / 3.0
+            return m, m, m
         deg = np.maximum(np.maximum(w_hm + w_hl, w_hm + w_ml), w_ml + w_hl)
         c = 1.0 / (1.0 + deg)
         corr = np.zeros((3,) + np.shape(d_max))
+        full_n = int(np.size(d_max))
         # Mirror of pair (a, b): query the reduced surface at the exchanged
         # stretches (l_A, l_C) with the implicit B, then map the principal
         # stresses (s_A, s_B, s_C) of that query back to (max, mid, min):
         #   (max, mid): query (l_mid, l_min) -> (s_B, s_A, s_C)
         #   (mid, min): query (l_max, l_mid) -> (s_A, s_C, s_B)
         #   (max, min): query (l_min, l_max) -> (s_C, s_B, s_A)
-        for w, la, lc, perm in ((w_hm, l_mid, l_min, (1, 0, 2)),
-                                (w_ml, l_max, l_mid, (0, 2, 1)),
-                                (w_hl, l_min, l_max, (2, 1, 0))):
-            k = w > 0.0
+        for pair_idx, (w, la, lc, perm) in enumerate(((w_hm, l_mid, l_min, (1, 0, 2)),
+                                                      (w_ml, l_max, l_mid, (0, 2, 1)),
+                                                      (w_hl, l_min, l_max, (2, 1, 0)))):
+            k = (w > 0.0) & (~triple)
             if not np.any(k):
                 continue
-            t_a, t_c = self._reduced_terms(la[k], lc[k], J[k])
+            t_a, t_c = self._reduced_terms(la[k], lc[k], J[k],
+                                           cache_key=pair_idx, mask=k, full_n=full_n)
             s_abc = ((2.0 / 3.0) * t_a - (1.0 / 3.0) * t_c,
                      -(1.0 / 3.0) * t_a - (1.0 / 3.0) * t_c,
                      -(1.0 / 3.0) * t_a + (2.0 / 3.0) * t_c)
@@ -316,7 +425,6 @@ class FlowGeneratedMPMModelPrincipal:
         new_max = d_max - c * corr[0]
         new_mid = d_mid - c * corr[1]
         new_min = d_min - c * corr[2]
-        triple = (w_hm == 1.0) & (w_ml == 1.0) & (w_hl == 1.0)
         if np.any(triple):
             m = (d_max + d_mid + d_min) / 3.0
             new_max = np.where(triple, m, new_max)
@@ -374,7 +482,11 @@ class FlowGeneratedMPMModelPrincipal:
         -------
         sigma : (N, 3, 3)
         """
-        J, lambdas, eigvecs, _, dW_dl1, dW_dl3 = self._query(F_batch)
+        self._skip_W = True
+        try:
+            J, lambdas, eigvecs, _, dW_dl1, dW_dl3 = self._query(F_batch)
+        finally:
+            self._skip_W = False
         lam_min = lambdas[:, 0]  # lambda_3 direction (smallest)
         lam_mid = lambdas[:, 1]  # lambda_2 direction (middle)
         lam_max = lambdas[:, 2]  # lambda_1 direction (largest)

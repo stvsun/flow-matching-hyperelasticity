@@ -1,13 +1,5 @@
-# Flow-matching package (flow_hyperelastic_v2/flow_hyperelastic): minimum versions.
-# The exact stack of the canonical runs (Euler) is pinned in requirements-euler.txt.
-torch>=2.0
-numpy>=1.24
+numpy>=1.24,<2.0
 scipy>=1.10
+torch>=2.1
 matplotlib>=3.7
-
-# Optional (not installed by this file):
-#   scikit-learn   validate_treloar.py isotonic post-processing (sklearn.isotonic)
-#   pandas         manuscript/figures_src/gen_fig11_summary_errors.py
-#   sympy          VandV/test_principal_stretch.py (symbolic checks)
-# point-cloud-utils is not used by the flow code (only by the legacy MPM files in mpm_core/;
-# scripts/setup_remote_training.sh still installs it and imports it as a setup check).
+huggingface_hub>=0.23

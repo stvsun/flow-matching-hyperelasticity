@@ -1,12 +1,22 @@
+# Python bytecode & environments
 __pycache__/
 *.py[cod]
 *$py.class
-.DS_Store
-.lake/
-*.olean
-*.ilean
-*.trace
-*.vtk
-*.vtp
+.venv/
+venv/
+.pytest_cache/
+
+# Downloaded HuggingFace weights & generated run outputs
+weights/
+runs/
+outputs/
 *.pt
-*.pth
+*.vtk
+
+# OS / editor artifacts
+.DS_Store
+*.swp
+*~
+
+# Lean build cache
+lean/.lake/

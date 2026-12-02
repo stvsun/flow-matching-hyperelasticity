@@ -33,14 +33,15 @@ mathematical identities and propositions in:
      identical principal invariants `I_1` and `I_2`.
 
 3. **Proposition 1 — Mode Separation on the Two-Stretch Domain**
-   (Section 2.2, Proposition 1):
+   (Section 2.3, Proposition 1):
    - `prop1_UT_PS_disjoint`, `prop1_PS_ET_disjoint`, `prop1_UT_ET_disjoint`,
      and `proposition_1_mode_separation`:
      For all stretches `λ, μ > 1`, the images of the uniaxial tension curve
-     `γ_UT(λ) = (λ, λ^(-1/2))`, pure shear curve `γ_PS(λ) = (λ, 1)`, and equibiaxial
-     tension curve `γ_ET(λ) = (λ, λ)` are pairwise disjoint, intersect exclusively
-     at the undeformed reference state `(1, 1)` (`prop1_common_reference_state`),
-     and satisfy the strict vertical ordering `λ^(-1/2) < 1 < λ` (`prop1_strict_ordering`).
+     `γ_UT(λ) = (λ, λ^(-1/2))`, pure shear curve `γ_PS(λ) = (λ, λ^(-1))`, and equibiaxial
+     tension curve `γ_ET(λ) = (λ, λ^(-2))` in `(λ_1, λ_3)` are pairwise disjoint, intersect
+     exclusively at the undeformed reference state `(1, 1)` (`prop1_common_reference_state`),
+     and satisfy the strict vertical ordering `0 < λ^(-2) < λ^(-1) < λ^(-1/2) < 1`
+     (`prop1_strict_ordering`).
 
 4. **Proposition 2 — Preservation of Baker–Ericksen Inequalities under Mesh Interpolation**
    (Section 4.1, Proposition 2):
@@ -206,11 +207,11 @@ theorem uniaxial_compression_equibiaxial_coincidence (lame : ℝ) (hle : 1 < lam
 /-- Uniaxial tension curve `γ_UT(λ) = (λ, λ^(-1/2))` on the two-stretch domain `(λ_1, λ_3)`. -/
 def gammaUT (lam : ℝ) : ℝ × ℝ := (lam, (Real.sqrt lam)⁻¹)
 
-/-- Pure shear (planar tension) curve `γ_PS(λ) = (λ, 1)` on the two-stretch domain `(λ_1, λ_3)`. -/
-def gammaPS (lam : ℝ) : ℝ × ℝ := (lam, 1)
+/-- Pure shear (planar tension) curve `γ_PS(λ) = (λ, λ^(-1))` on the two-stretch domain `(λ_1, λ_3)`. -/
+def gammaPS (lam : ℝ) : ℝ × ℝ := (lam, lam⁻¹)
 
-/-- Equibiaxial tension curve `γ_ET(λ) = (λ, λ)` on the two-stretch domain `(λ_1, λ_3)`. -/
-def gammaET (lam : ℝ) : ℝ × ℝ := (lam, lam)
+/-- Equibiaxial tension curve `γ_ET(λ) = (λ, λ^(-2))` on the two-stretch domain `(λ_1, λ_3)`. -/
+def gammaET (lam : ℝ) : ℝ × ℝ := (lam, (lam ^ 2)⁻¹)
 
 /-- All three canonical deformation paths intersect at the undeformed reference state `(1, 1)`
 when `λ = 1`. -/
@@ -219,43 +220,68 @@ theorem prop1_common_reference_state :
   unfold gammaUT gammaPS gammaET
   simp
 
-/-- Strict vertical ordering of the three curves at every stretch `λ > 1`:
-`λ^(-1/2) < 1 < λ`. -/
+/-- Strict vertical ordering of the three curves in `(λ_1, λ_3)` at every stretch `λ > 1`:
+`0 < λ^(-2) < λ^(-1) < λ^(-1/2) < 1`. -/
 theorem prop1_strict_ordering {lam : ℝ} (hlam : 1 < lam) :
-    (Real.sqrt lam)⁻¹ < 1 ∧ 1 < lam := by
-  refine ⟨?_, hlam⟩
-  have hsqrt : 1 < Real.sqrt lam := by
+    0 < (lam ^ 2)⁻¹ ∧
+    (lam ^ 2)⁻¹ < lam⁻¹ ∧
+    lam⁻¹ < (Real.sqrt lam)⁻¹ ∧
+    (Real.sqrt lam)⁻¹ < 1 := by
+  have hpos : 0 < lam := by linarith
+  have hsqrt_pos : 0 < Real.sqrt lam := Real.sqrt_pos.mpr hpos
+  have hsqrt_gt_one : 1 < Real.sqrt lam := by
     rw [← Real.sqrt_one]
     exact Real.sqrt_lt_sqrt zero_le_one hlam
-  exact inv_lt_one_of_one_lt₀ hsqrt
+  have hsqrt_lt_lam : Real.sqrt lam < lam := by
+    have h1 : Real.sqrt lam * 1 < Real.sqrt lam * Real.sqrt lam :=
+      mul_lt_mul_of_pos_left hsqrt_gt_one hsqrt_pos
+    simpa [mul_one, Real.mul_self_sqrt (le_of_lt hpos)] using h1
+  have hlam_lt_sq : lam < lam ^ 2 := by
+    calc
+      lam = lam * 1 := (mul_one lam).symm
+      _ < lam * lam := mul_lt_mul_of_pos_left hlam hpos
+      _ = lam ^ 2 := (sq lam).symm
+  refine ⟨inv_pos.mpr (sq_pos_of_pos hpos), ?_, ?_, ?_⟩
+  · exact inv_strictAnti₀ hpos hlam_lt_sq
+  · exact inv_strictAnti₀ hsqrt_pos hsqrt_lt_lam
+  · exact inv_lt_one_of_one_lt₀ hsqrt_gt_one
 
 /-- **Proposition 1 (Part a)**: Uniaxial tension and pure shear curves are disjoint for `λ, μ > 1`. -/
 theorem prop1_UT_PS_disjoint {lam mu : ℝ} (hlam : 1 < lam) (_hmu : 1 < mu) :
     gammaUT lam ≠ gammaPS mu := by
   intro h
   unfold gammaUT gammaPS at h
-  have h2 : (Real.sqrt lam)⁻¹ = 1 := congrArg Prod.snd h
-  have hlt : (Real.sqrt lam)⁻¹ < 1 := (prop1_strict_ordering hlam).1
+  have h1 : lam = mu := congrArg Prod.fst h
+  have h2 : (Real.sqrt lam)⁻¹ = mu⁻¹ := congrArg Prod.snd h
+  rw [← h1] at h2
+  have hlt : lam⁻¹ < (Real.sqrt lam)⁻¹ := (prop1_strict_ordering hlam).2.2.1
   linarith
 
 /-- **Proposition 1 (Part b)**: Pure shear and equibiaxial tension curves are disjoint for `λ, μ > 1`. -/
-theorem prop1_PS_ET_disjoint {lam mu : ℝ} (_hlam : 1 < lam) (hmu : 1 < mu) :
+theorem prop1_PS_ET_disjoint {lam mu : ℝ} (hlam : 1 < lam) (_hmu : 1 < mu) :
     gammaPS lam ≠ gammaET mu := by
   intro h
   unfold gammaPS gammaET at h
-  have h2 : (1 : ℝ) = mu := congrArg Prod.snd h
+  have h1 : lam = mu := congrArg Prod.fst h
+  have h2 : lam⁻¹ = (mu ^ 2)⁻¹ := congrArg Prod.snd h
+  rw [← h1] at h2
+  have hlt : (lam ^ 2)⁻¹ < lam⁻¹ := (prop1_strict_ordering hlam).2.1
   linarith
 
 /-- **Proposition 1 (Part c)**: Uniaxial tension and equibiaxial tension curves are disjoint for `λ, μ > 1`. -/
-theorem prop1_UT_ET_disjoint {lam mu : ℝ} (hlam : 1 < lam) (hmu : 1 < mu) :
+theorem prop1_UT_ET_disjoint {lam mu : ℝ} (hlam : 1 < lam) (_hmu : 1 < mu) :
     gammaUT lam ≠ gammaET mu := by
   intro h
   unfold gammaUT gammaET at h
-  have h2 : (Real.sqrt lam)⁻¹ = mu := congrArg Prod.snd h
-  have hlt : (Real.sqrt lam)⁻¹ < 1 := (prop1_strict_ordering hlam).1
+  have h1 : lam = mu := congrArg Prod.fst h
+  have h2 : (Real.sqrt lam)⁻¹ = (mu ^ 2)⁻¹ := congrArg Prod.snd h
+  rw [← h1] at h2
+  have hord := prop1_strict_ordering hlam
+  have hlt1 : (lam ^ 2)⁻¹ < lam⁻¹ := hord.2.1
+  have hlt2 : lam⁻¹ < (Real.sqrt lam)⁻¹ := hord.2.2.1
   linarith
 
-/-- **Proposition 1 (Complete Statement — Mode Separation on `U`)**:
+/-- **Proposition 1 (Complete Statement — Mode Separation on `(λ_1, λ_3)`)**:
 The uniaxial tension, pure shear, and equibiaxial tension curves are pairwise disjoint
 for all stretches `λ, μ > 1`, while meeting at `(1, 1)` at `λ = 1`. -/
 theorem proposition_1_mode_separation {lam mu : ℝ} (hlam : 1 < lam) (hmu : 1 < mu) :
@@ -336,6 +362,62 @@ theorem proposition_2_baker_ericksen_preservation
   have hd1 : 0 ≤ lam1 - lam2 := by linarith
   have hd3 : 0 ≤ lam3 - lam2 := by linarith
   exact ⟨hg1, hg3, div_nonneg hg1 hd1, div_nonneg hg3 hd3⟩
+
+/-- **Lemma for Proposition 2 (Ordered Sector — Non-positive Component)**:
+If every triangle `f ∈ S` has non-negative area `A f ≥ 0` and non-positive raw face
+gradient `a f ≤ 0`, then the area-weighted vertex gradient is non-positive. -/
+theorem vertex_gradient_nonpos {ι : Type*} (S : Finset ι) (A a : ι → ℝ)
+    (hA : ∀ f ∈ S, 0 ≤ A f) (ha : ∀ f ∈ S, a f ≤ 0) :
+    areaWeightedVertexGrad S A a ≤ 0 := by
+  unfold areaWeightedVertexGrad
+  exact div_nonpos_of_nonpos_of_nonneg
+    (Finset.sum_nonpos (fun f hf ↦ mul_nonpos_of_nonneg_of_nonpos (hA f hf) (ha f hf)))
+    (sum_nonneg hA)
+
+/-- **Lemma for Proposition 2 (Ordered Sector — Barycentric Non-positivity)**:
+If `b k ≥ 0` and `gv k ≤ 0`, then `barycentricInterp b gv ≤ 0`. -/
+theorem barycentric_gradient_nonpos (b gv : Fin 3 → ℝ)
+    (hb : ∀ k : Fin 3, 0 ≤ b k) (hgv : ∀ k : Fin 3, gv k ≤ 0) :
+    barycentricInterp b gv ≤ 0 := by
+  unfold barycentricInterp
+  exact Finset.sum_nonpos (fun k _ ↦ mul_nonpos_of_nonneg_of_nonpos (hb k) (hgv k))
+
+/-- **Proposition 2 (Ordered-Sector Baker–Ericksen Cone Preservation Theorem)**:
+In the canonical ordered sector `λ_1 > λ_2 > λ_3`, where `g_1 = σ_1 - σ_2 = ∂W/∂(ln λ_1)`
+and `g_3 = σ_3 - σ_2 = ∂W/∂(ln λ_3)`, full Baker–Ericksen ordering (`σ_1 ≥ σ_2 ≥ σ_3`)
+corresponds to the convex cone `g_1 ≥ 0`, `g_3 ≤ 0` (which automatically implies
+`σ_1 - σ_3 = g_1 - g_3 ≥ 0`). If all triangles in the vertex stars `S k` (`k ∈ {0,1,2}`)
+lie in this cone (`a1 f ≥ 0` and `a3 f ≤ 0`), then area-weighted vertex averaging and
+barycentric interpolation preserve the cone and all three pairwise Baker–Ericksen quotients
+`(σ_1 - σ_2)/(λ_1 - λ_2) ≥ 0`, `(σ_2 - σ_3)/(λ_2 - λ_3) ≥ 0`, and
+`(σ_1 - σ_3)/(λ_1 - λ_3) ≥ 0`. -/
+theorem proposition_2_ordered_sector_baker_ericksen
+    {ι : Type*} (S : Fin 3 → Finset ι) (A a1 a3 : ι → ℝ) (b : Fin 3 → ℝ)
+    (lam1 lam2 lam3 : ℝ)
+    (hA : ∀ k : Fin 3, ∀ f ∈ S k, 0 ≤ A f)
+    (ha1 : ∀ k : Fin 3, ∀ f ∈ S k, 0 ≤ a1 f)
+    (ha3 : ∀ k : Fin 3, ∀ f ∈ S k, a3 f ≤ 0)
+    (hb : ∀ k : Fin 3, 0 ≤ b k)
+    (hlam12 : lam2 < lam1) (hlam23 : lam3 < lam2) :
+    let gv1 : Fin 3 → ℝ := fun k ↦ areaWeightedVertexGrad (S k) A a1
+    let gv3 : Fin 3 → ℝ := fun k ↦ areaWeightedVertexGrad (S k) A a3
+    let g1 := barycentricInterp b gv1
+    let g3 := barycentricInterp b gv3
+    0 ≤ g1 ∧ g3 ≤ 0 ∧ 0 ≤ g1 - g3 ∧
+    0 ≤ g1 / (lam1 - lam2) ∧ 0 ≤ (-g3) / (lam2 - lam3) ∧ 0 ≤ (g1 - g3) / (lam1 - lam3) := by
+  intro gv1 gv3 g1 g3
+  have hgv1 : ∀ k : Fin 3, 0 ≤ gv1 k :=
+    fun k ↦ vertex_gradient_nonneg (S k) A a1 (hA k) (ha1 k)
+  have hgv3 : ∀ k : Fin 3, gv3 k ≤ 0 :=
+    fun k ↦ vertex_gradient_nonpos (S k) A a3 (hA k) (ha3 k)
+  have hg1 : 0 ≤ g1 := barycentric_gradient_nonneg b gv1 hb hgv1
+  have hg3 : g3 ≤ 0 := barycentric_gradient_nonpos b gv3 hb hgv3
+  have hg13 : 0 ≤ g1 - g3 := by linarith
+  have hng3 : 0 ≤ -g3 := by linarith
+  have hd12 : 0 ≤ lam1 - lam2 := by linarith
+  have hd23 : 0 ≤ lam2 - lam3 := by linarith
+  have hd13 : 0 ≤ lam1 - lam3 := by linarith
+  exact ⟨hg1, hg3, hg13, div_nonneg hg1 hd12, div_nonneg hng3 hd23, div_nonneg hg13 hd13⟩
 
 /-!
 ## Section 4: Approximation Order of the Mesh Constitutive Operator

@@ -7,6 +7,7 @@ Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) and
 never on `sorryAx`.
 -/
 import FlowMatchingHyperelasticity
+import UnstructuredConstitutiveMesh
 
 namespace FlowMatchingHyperelasticity
 
@@ -25,9 +26,29 @@ namespace FlowMatchingHyperelasticity
 #print axioms vertex_gradient_nonneg
 #print axioms barycentric_gradient_nonneg
 #print axioms proposition_2_baker_ericksen_preservation
+#print axioms vertex_gradient_nonpos
+#print axioms barycentric_gradient_nonpos
+#print axioms proposition_2_ordered_sector_baker_ericksen
 #print axioms barycentric_taylor_error_identity
 #print axioms proposition_3_affine_reproduction
 #print axioms proposition_3_quadratic_energy_bound
 #print axioms proposition_3_linear_gradient_bound
+
+open UnstructuredConstitutiveMesh
+#print axioms unstructured_vertex_grad_nonneg
+#print axioms unstructured_bary_grad_nonneg
+#print axioms unstructured_baker_ericksen_preservation
+#print axioms ray_extrapolation_strict_mono
+#print axioms ray_extrapolation_positive_work
+#print axioms ray_extrapolation_tangent_pos
+#print axioms facet_walk_step_contract_1d
+#print axioms facet_walk_step_sq_contract_1d
+#print axioms fused_simplex_interp_eq_barycentric
+#print axioms newton_spectral_eval_b3
+#print axioms newton_spectral_eval_b2
+#print axioms newton_spectral_cancellation_identity
+#print axioms newton_spectral_eval_b1
+#print axioms newton_spectral_degenerate_b12
+#print axioms gimp_piecewise_grad_envelope
 
 end FlowMatchingHyperelasticity

@@ -688,6 +688,8 @@ class ConstitutiveMeshModel:
                                       minlength=n_verts) / vtx_grad_count
         self.vtx_dW_dI2 = np.bincount(idx, weights=np.repeat(self.face_dW_dI2, 3),
                                       minlength=n_verts) / vtx_grad_count
+        if getattr(self, "_tri_bary", None) is not None:
+            self._enable_mpm_fastpath()
     
     def _bary_in_bounds(self, pts, simplex_idx):
         """
@@ -756,6 +758,86 @@ class ConstitutiveMeshModel:
         self._cached_simplex = None
         self._cache_hits = 0
         self._cache_misses = 0
+        if hasattr(self, "_aux_caches"):
+            self._aux_caches.clear()
+
+    def _enable_mpm_fastpath(self):
+        """Precompute per-triangle barycentric coefficients and, for a
+        structured 'grid_bs' mesh, the O(1) rectilinear cell-to-triangle table
+        used by MPM queries and mirror queries."""
+        S = self.tri.simplices
+        if len(S) == 0:
+            self._tri_bary = None
+            self._grid_accel = None
+            self._aux_caches = {}
+            return
+        p0 = self.points_2d[S[:, 0]]
+        p1 = self.points_2d[S[:, 1]]
+        p2 = self.points_2d[S[:, 2]]
+        dy12 = np.ascontiguousarray(p1[:, 1] - p2[:, 1])
+        dx21 = np.ascontiguousarray(p2[:, 0] - p1[:, 0])
+        dy20 = np.ascontiguousarray(p2[:, 1] - p0[:, 1])
+        dx02 = np.ascontiguousarray(p0[:, 0] - p2[:, 0])
+        d = np.ascontiguousarray(dy12 * dx02 + dx21 * (p0[:, 1] - p2[:, 1]))
+        p2x = np.ascontiguousarray(p2[:, 0])
+        p2y = np.ascontiguousarray(p2[:, 1])
+        self._tri_bary = (p2x, p2y, dy12, dx21, dy20, dx02, d)
+        self._aux_caches = {}
+        self._grid_accel = None
+        if getattr(self.tri, "rule", None) == "grid_bs":
+            P = self.points_2d
+            ux, ix = np.unique(P[:, 0], return_inverse=True)
+            uy, iy = np.unique(P[:, 1], return_inverse=True)
+            nx, ny = len(ux), len(uy)
+            if nx >= 2 and ny >= 2 and nx * ny <= 4 * len(P):
+                tri_ix, tri_iy = ix[S], iy[S]
+                ci_min, cj_min = tri_ix.min(axis=1), tri_iy.min(axis=1)
+                ci_max, cj_max = tri_ix.max(axis=1), tri_iy.max(axis=1)
+                is_unit = (ci_max == ci_min + 1) & (cj_max == cj_min + 1)
+                off = (tri_ix - ci_min[:, None]).sum(axis=1) + (tri_iy - cj_min[:, None]).sum(axis=1)
+                cell_tri = np.full((nx - 1, ny - 1, 2), -1, dtype=np.intc)
+                for t_idx in np.flatnonzero(is_unit):
+                    if off[t_idx] == 2:
+                        cell_tri[ci_min[t_idx], cj_min[t_idx], 0] = t_idx
+                    elif off[t_idx] == 4:
+                        cell_tri[ci_min[t_idx], cj_min[t_idx], 1] = t_idx
+                full = (cell_tri[:, :, 0] >= 0) & (cell_tri[:, :, 1] >= 0)
+                cell_tri[~full] = -1
+                if np.any(full):
+                    inv_dx = 1.0 / np.diff(ux)
+                    inv_dy = 1.0 / np.diff(uy)
+                    self._grid_accel = (ux, uy, inv_dx, inv_dy, cell_tri)
+
+    def _locate_points(self, pts):
+        """Find containing simplex indices for (M, 2) pts, using the O(1)
+        structured-grid cell/backslash-diagonal lookup when enabled and
+        falling back to self.tri.find_simplex on boundary/edge/outside points."""
+        acc = getattr(self, "_grid_accel", None)
+        if acc is None or len(pts) == 0:
+            return self.tri.find_simplex(pts)
+        ux, uy, inv_dx, inv_dy, cell_tri = acc
+        nx, ny = len(ux), len(uy)
+        qx, qy = pts[:, 0], pts[:, 1]
+        ci = np.searchsorted(ux, qx, side="right") - 1
+        cj = np.searchsorted(uy, qy, side="right") - 1
+        in_box = (ci >= 0) & (ci < nx - 1) & (cj >= 0) & (cj < ny - 1)
+        ci_c = np.clip(ci, 0, nx - 2)
+        cj_c = np.clip(cj, 0, ny - 2)
+        u = (qx - ux[ci_c]) * inv_dx[ci_c]
+        v = (qy - uy[cj_c]) * inv_dy[cj_c]
+        s = u + v
+        upper = (s > 1.0).astype(np.intp)
+        cand = cell_tri[ci_c, cj_c, upper]
+        margin = np.where(upper == 0,
+                          np.minimum(np.minimum(u, v), 1.0 - s),
+                          np.minimum(np.minimum(1.0 - u, 1.0 - v), s - 1.0))
+        sure = in_box & (cand >= 0) & (margin > 1e-9)
+        if np.all(sure):
+            return cand
+        out = cand.copy()
+        miss = ~sure
+        out[miss] = self.tri.find_simplex(pts[miss])
+        return out
 
     @property
     def cache_stats(self):
@@ -1008,7 +1090,28 @@ class ConstitutiveMeshModel:
             W_o[sl], g_o[sl] = W_s, g_s
         return W_o, g_o[:, 0], g_o[:, 1], dist
 
-    def _evaluate(self, pts, simplex_idx):
+    def _bary_coords_fast(self, pts, si):
+        p2x, p2y, dy12, dx21, dy20, dx02, d = self._tri_bary
+        dx = pts[:, 0] - p2x[si]
+        dy = pts[:, 1] - p2y[si]
+        inv_d = d[si]
+        b0 = (dy12[si] * dx + dx21[si] * dy) / inv_d
+        b1 = (dy20[si] * dx + dx02[si] * dy) / inv_d
+        b2 = 1.0 - b0 - b1
+        return b0, b1, b2
+
+    def _interp_from_bary(self, si, b0, b1, b2, need_W=True):
+        verts = self.tri.simplices[si]
+        v0, v1, v2 = verts[:, 0], verts[:, 1], verts[:, 2]
+        if need_W:
+            W_out = b0 * self.W_vals[v0] + b1 * self.W_vals[v1] + b2 * self.W_vals[v2]
+        else:
+            W_out = np.zeros(len(si))
+        dW1_out = b0 * self.vtx_dW_dI1[v0] + b1 * self.vtx_dW_dI1[v1] + b2 * self.vtx_dW_dI1[v2]
+        dW2_out = b0 * self.vtx_dW_dI2[v0] + b1 * self.vtx_dW_dI2[v1] + b2 * self.vtx_dW_dI2[v2]
+        return W_out, dW1_out, dW2_out
+
+    def _evaluate(self, pts, simplex_idx, need_W=True):
         """W and gradients at the (N, 2) points pts whose containing simplices
         are simplex_idx (-1 = outside the hull). Returns W, dW_dI1, dW_dI2,
         the indices of the outside points and their distances (policy
@@ -1038,9 +1141,10 @@ class ConstitutiveMeshModel:
                   (p0[:, 0] - p2[:, 0]) * (p[:, 1] - p2[:, 1])) / d
             b2 = 1.0 - b0 - b1
             
-            W_out[inside] = (b0 * self.W_vals[verts[:, 0]] +
-                             b1 * self.W_vals[verts[:, 1]] +
-                             b2 * self.W_vals[verts[:, 2]])
+            if need_W:
+                W_out[inside] = (b0 * self.W_vals[verts[:, 0]] +
+                                 b1 * self.W_vals[verts[:, 1]] +
+                                 b2 * self.W_vals[verts[:, 2]])
 
             # Gradients: interpolate vertex-averaged gradients via barycentric
             # coordinates for C0 continuity across triangle edges
@@ -1065,13 +1169,14 @@ class ConstitutiveMeshModel:
             dW2_out[ko] = g2_o
         return W_out, dW1_out, dW2_out, ko, dist
 
-    def query(self, I1, I2):
+    def query(self, I1, I2, need_W=True):
         """
         Query the constitutive model at given invariant values.
         Vectorized — no Python loops over query points.
         
         Args:
             I1, I2: scalar or (N,) arrays
+            need_W: if False, skip interpolating W for in-hull points
         
         Returns:
             W: energy value(s)
@@ -1083,24 +1188,72 @@ class ConstitutiveMeshModel:
         I2_arr = np.atleast_1d(np.asarray(I2, dtype=np.float64))
         pts = np.column_stack([I1_arr, I2_arr])
         N = len(pts)
-        
-        # Find containing simplex — use cache when available
-        if (self._cached_simplex is not None
-                and len(self._cached_simplex) == N):
-            still_valid = self._bary_in_bounds(pts, self._cached_simplex)
-            simplex_idx = self._cached_simplex.copy()
-            need_search = ~still_valid
-            n_miss = int(need_search.sum())
-            if n_miss > 0:
-                simplex_idx[need_search] = self.tri.find_simplex(pts[need_search])
-            self._cache_hits += N - n_miss
-            self._cache_misses += n_miss
+
+        if getattr(self, "_tri_bary", None) is not None and N > 0:
+            if self._cached_simplex is not None and len(self._cached_simplex) == N:
+                simplex_idx = self._cached_simplex.copy()
+                if (simplex_idx >= 0).all():
+                    b0, b1, b2 = self._bary_coords_fast(pts, simplex_idx)
+                    still_valid = (b0 >= -1e-10) & (b1 >= -1e-10) & (b2 >= -1e-10)
+                    if still_valid.all():
+                        self._cache_hits += N
+                        self.n_queries += int(N)
+                        W_out, dW1_out, dW2_out = self._interp_from_bary(simplex_idx, b0, b1, b2, need_W=need_W)
+                        if scalar_input:
+                            return W_out[0], dW1_out[0], dW2_out[0]
+                        return W_out, dW1_out, dW2_out
+                    need_search = ~still_valid
+                    n_miss = int(need_search.sum())
+                    simplex_idx[need_search] = self._locate_points(pts[need_search])
+                    self._cache_hits += N - n_miss
+                    self._cache_misses += n_miss
+                    self._cached_simplex = simplex_idx.copy()
+                    if (simplex_idx >= 0).all():
+                        b0[need_search], b1[need_search], b2[need_search] = self._bary_coords_fast(
+                            pts[need_search], simplex_idx[need_search])
+                        self.n_queries += int(N)
+                        W_out, dW1_out, dW2_out = self._interp_from_bary(simplex_idx, b0, b1, b2, need_W=need_W)
+                        if scalar_input:
+                            return W_out[0], dW1_out[0], dW2_out[0]
+                        return W_out, dW1_out, dW2_out
+                else:
+                    still_valid = self._bary_in_bounds(pts, simplex_idx)
+                    need_search = ~still_valid
+                    n_miss = int(need_search.sum())
+                    if n_miss > 0:
+                        simplex_idx[need_search] = self._locate_points(pts[need_search])
+                    self._cache_hits += N - n_miss
+                    self._cache_misses += n_miss
+                    self._cached_simplex = simplex_idx.copy()
+            else:
+                simplex_idx = self._locate_points(pts)
+                self._cache_misses += N
+                self._cached_simplex = simplex_idx.copy()
+                if (simplex_idx >= 0).all():
+                    b0, b1, b2 = self._bary_coords_fast(pts, simplex_idx)
+                    self.n_queries += int(N)
+                    W_out, dW1_out, dW2_out = self._interp_from_bary(simplex_idx, b0, b1, b2, need_W=need_W)
+                    if scalar_input:
+                        return W_out[0], dW1_out[0], dW2_out[0]
+                    return W_out, dW1_out, dW2_out
         else:
-            simplex_idx = self.tri.find_simplex(pts)
-            self._cache_misses += N
-        self._cached_simplex = simplex_idx.copy()
+            # Find containing simplex — use cache when available
+            if (self._cached_simplex is not None
+                    and len(self._cached_simplex) == N):
+                still_valid = self._bary_in_bounds(pts, self._cached_simplex)
+                simplex_idx = self._cached_simplex.copy()
+                need_search = ~still_valid
+                n_miss = int(need_search.sum())
+                if n_miss > 0:
+                    simplex_idx[need_search] = self.tri.find_simplex(pts[need_search])
+                self._cache_hits += N - n_miss
+                self._cache_misses += n_miss
+            else:
+                simplex_idx = self.tri.find_simplex(pts)
+                self._cache_misses += N
+            self._cached_simplex = simplex_idx.copy()
         
-        W_out, dW1_out, dW2_out, ko, dist = self._evaluate(pts, simplex_idx)
+        W_out, dW1_out, dW2_out, ko, dist = self._evaluate(pts, simplex_idx, need_W=need_W)
         self.n_queries += int(N)
         if ko.size:
             self.n_outside += int(ko.size)
@@ -1114,7 +1267,7 @@ class ConstitutiveMeshModel:
             return W_out[0], dW1_out[0], dW2_out[0]
         return W_out, dW1_out, dW2_out
 
-    def query_aux(self, I1, I2):
+    def query_aux(self, I1, I2, need_W=True, cache_key=None, mask=None, full_n=None):
         """Same values as query() (up to the simplex chosen for a point on a
         shared edge) without touching the simplex cache or the hull counters:
         for auxiliary evaluations such as the principal adapter's mirror
@@ -1124,7 +1277,56 @@ class ConstitutiveMeshModel:
         I1_arr = np.atleast_1d(np.asarray(I1, dtype=np.float64))
         I2_arr = np.atleast_1d(np.asarray(I2, dtype=np.float64))
         pts = np.column_stack([I1_arr, I2_arr])
-        W_out, dW1_out, dW2_out, _, _ = self._evaluate(pts, self.tri.find_simplex(pts))
+        N = len(pts)
+        if getattr(self, "_tri_bary", None) is not None and N > 0:
+            if cache_key is not None and mask is not None and full_n is not None:
+                slot = self._aux_caches.get(cache_key)
+                if slot is None or len(slot) != full_n:
+                    slot = np.full(full_n, -1, dtype=np.intc)
+                    self._aux_caches[cache_key] = slot
+                si = slot[mask]
+                if (si >= 0).all():
+                    b0, b1, b2 = self._bary_coords_fast(pts, si)
+                    still_valid = (b0 > 1e-9) & (b1 > 1e-9) & (b2 > 1e-9)
+                    if not still_valid.all():
+                        miss = ~still_valid
+                        si[miss] = self._locate_points(pts[miss])
+                        slot[mask] = si
+                        if (si >= 0).all():
+                            b0[miss], b1[miss], b2[miss] = self._bary_coords_fast(pts[miss], si[miss])
+                    if (si >= 0).all():
+                        W_out, dW1_out, dW2_out = self._interp_from_bary(si, b0, b1, b2, need_W=need_W)
+                        if scalar_input:
+                            return W_out[0], dW1_out[0], dW2_out[0]
+                        return W_out, dW1_out, dW2_out
+                else:
+                    still_valid = self._bary_in_bounds(pts, si)
+                    miss = ~still_valid
+                    if miss.any():
+                        si[miss] = self._locate_points(pts[miss])
+                        slot[mask] = si
+                    if (si >= 0).all():
+                        b0, b1, b2 = self._bary_coords_fast(pts, si)
+                        W_out, dW1_out, dW2_out = self._interp_from_bary(si, b0, b1, b2, need_W=need_W)
+                        if scalar_input:
+                            return W_out[0], dW1_out[0], dW2_out[0]
+                        return W_out, dW1_out, dW2_out
+                W_out, dW1_out, dW2_out, _, _ = self._evaluate(pts, si, need_W=need_W)
+                if scalar_input:
+                    return W_out[0], dW1_out[0], dW2_out[0]
+                return W_out, dW1_out, dW2_out
+            si = self._locate_points(pts)
+            if (si >= 0).all():
+                b0, b1, b2 = self._bary_coords_fast(pts, si)
+                W_out, dW1_out, dW2_out = self._interp_from_bary(si, b0, b1, b2, need_W=need_W)
+                if scalar_input:
+                    return W_out[0], dW1_out[0], dW2_out[0]
+                return W_out, dW1_out, dW2_out
+            W_out, dW1_out, dW2_out, _, _ = self._evaluate(pts, si, need_W=need_W)
+            if scalar_input:
+                return W_out[0], dW1_out[0], dW2_out[0]
+            return W_out, dW1_out, dW2_out
+        W_out, dW1_out, dW2_out, _, _ = self._evaluate(pts, self.tri.find_simplex(pts), need_W=need_W)
         if scalar_input:
             return W_out[0], dW1_out[0], dW2_out[0]
         return W_out, dW1_out, dW2_out

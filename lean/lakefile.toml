@@ -17,4 +17,4 @@ rev = "v4.30.0"
 [[lean_lib]]
 name = "FlowMatchingHyperelasticity"
 srcDir = "src"
-roots = ["FlowMatchingHyperelasticity", "AxiomAudit"]
+roots = ["FlowMatchingHyperelasticity", "AxiomAudit", "UnstructuredConstitutiveMesh"]
